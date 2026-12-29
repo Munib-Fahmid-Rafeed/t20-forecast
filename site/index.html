@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>T20 Forecast</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23a63a2b'/%3E%3Cpath d='M5 2q4 6 0 12M11 2q-4 6 0 12' stroke='white' fill='none'/%3E%3C/svg%3E">
 <meta name="description" content="Win chances and player forecasts for upcoming T20 cricket matches, with a public record of every prediction.">
 <style>
 :root{--bg:#f6f5f1;--card:#fff;--ink:#1c2320;--soft:#5c6661;--line:#dfddd4;--a:#0f5c4a;--b:#c9a24a;--good:#0f6b4f;--bad:#a63a2b}
@@ -78,16 +79,18 @@ a{color:inherit}
 // Everything from data.json is written as text, never as HTML.
 const el=(tag,props={},...kids)=>{const n=document.createElement(tag);for(const[k,v]of Object.entries(props))k==='class'?n.className=v:k==='style'?n.style.cssText=v:n.setAttribute(k,v);for(const x of kids.flat())if(x!==null&&x!==undefined&&x!==false)n.append(x);return n};
 const pct=x=>x<.005?'<1%':x>.995?'>99%':Math.round(x*100)+'%';
+// both sides of one match, rounded so that they always add up to 100%
+const share=(m,first)=>{const a=Math.min(99,Math.max(1,Math.round(m.win1*100)));return (first?a:100-a)+'%'};
 const day=s=>new Date(s+'T00:00:00Z').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
 const table=(head,rows)=>el('div',{class:'scroll'},el('table',{},el('thead',{},el('tr',{},head.map(h=>el('th',{scope:'col'},h)))),el('tbody',{},rows.map(r=>el('tr',{},r.map(c=>el('td',{},c)))))));
 const who=(name,tag)=>el('span',{},name,tag?el('span',{class:'tag'},tag):null);
-function bar(m){return el('div',{class:'bar',role:'img','aria-label':m.team1+' '+pct(m.win1)+', '+m.team2+' '+pct(1-m.win1)},el('i',{style:'width:'+(m.win1*100)+'%'}))}
+function bar(m){return el('div',{class:'bar',role:'img','aria-label':m.team1+' '+share(m,true)+', '+m.team2+' '+share(m,false)},el('i',{style:'width:'+(m.win1*100)+'%'}))}
 function where(m){return [day(m.date),m.time?m.time+' local time':'',m.ground+(m.city&&m.city!==m.ground?', '+m.city:'')].filter(Boolean).join(' · ')}
 function card(m,leagues){
   const best=(t,key,label)=>{const a=[...t[key]].sort((x,y)=>y.top-x.top)[0];return a?a.name+' '+pct(a.top):'–'};
   return el('article',{class:'card'},
     el('div',{class:'top soft'},el('span',{},leagues[m.league]||m.league),el('span',{},where(m))),
-    el('div',{class:'pair'},el('span',{},m.team1,el('span',{class:'pct'},pct(m.win1))),el('span',{},m.team2,el('span',{class:'pct'},pct(1-m.win1)))),
+    el('div',{class:'pair'},el('span',{},m.team1,el('span',{class:'pct'},share(m,true))),el('span',{},m.team2,el('span',{class:'pct'},share(m,false)))),
     bar(m),
     m.note?el('p',{class:'soft'},m.note):null,
     el('details',{},el('summary',{},'Player forecasts'),
@@ -117,7 +120,7 @@ function showRecord(d){
     const pick=m.win1>.5?m.team1:m.team2,ok=m.winner===pick;
     box.append(el('article',{class:'card'},el('div',{class:'top soft'},el('span',{},d.leagues[m.league]),el('span',{},day(m.date))),
       el('div',{class:'pair'},el('span',{},m.team1+' ',el('span',{class:'soft'},m.score1||'')),el('span',{},m.team2+' ',el('span',{class:'soft'},m.score2||''))),bar(m),
-      el('p',{},'We said '+pick+' '+pct(Math.max(m.win1,1-m.win1))+'. ',m.winner?el('span',{class:ok?'right':'wrong'},ok?'Right':'Wrong'):'Not scored',': '+m.result+'.')));
+      el('p',{},'We said '+pick+' '+share(m,m.win1>.5)+'. ',m.winner?el('span',{class:ok?'right':'wrong'},ok?'Right':'Wrong'):'Not scored',': '+m.result+'.')));
   });
 }
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-pressed',x===b));['upcoming','record','about'].forEach(i=>document.getElementById(i).hidden=i!==b.dataset.page)});
