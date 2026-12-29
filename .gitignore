@@ -1,0 +1,10 @@
+.venv/
+.idea/
+__pycache__/
+data/
+docs/
+results/
+tables/*
+!tables/styles.csv
+models/ball_model_test.pt
+main.py

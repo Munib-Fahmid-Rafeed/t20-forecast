@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T20 Forecast</title>
+<meta name="description" content="Win chances and player forecasts for upcoming T20 cricket matches, with a public record of every prediction.">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1c2320;--soft:#5c6661;--line:#dfddd4;--a:#0f5c4a;--b:#c9a24a;--good:#0f6b4f;--bad:#a63a2b}
+@media (prefers-color-scheme:dark){:root{--bg:#121715;--card:#1b2220;--ink:#e9ece9;--soft:#9ba6a1;--line:#2d3733;--a:#3fa98c;--b:#c9a24a;--good:#5cc3a1;--bad:#e58474}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,header,footer{max-width:860px;margin:auto;padding:0 18px}
+header{padding-top:34px}
+h1{font-size:30px;line-height:1.15;margin:0 0 6px;letter-spacing:-.02em}
+h2{font-size:19px;margin:0}
+p{margin:0 0 10px}
+.soft{color:var(--soft);font-size:14px}
+nav{display:flex;gap:6px;margin:22px 0 14px;flex-wrap:wrap}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:7px;padding:7px 13px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.filter{margin:0 0 16px}.filter button{padding:3px 10px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:0 0 14px}
+.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.pair{display:flex;justify-content:space-between;gap:14px;font-weight:650;font-size:18px}
+.pair>span:last-child{text-align:right}
+.pct{font-size:26px;font-variant-numeric:tabular-nums;display:block;line-height:1.2}
+.bar{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:8px 0;background:var(--b)}
+.bar i{background:var(--a);border-right:2px solid var(--card)}
+details{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+summary{cursor:pointer;font-weight:600;padding:4px 0}
+.teams{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:8px}
+@media (max-width:680px){.teams{grid-template-columns:1fr}}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums;margin:4px 0 14px}
+th,td{text-align:right;padding:5px 4px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-weight:500;color:var(--soft)}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+.tag{color:var(--soft);font-size:12px;display:block}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:14px}
+.stats b{display:block;font-size:28px;line-height:1.2}
+.right{color:var(--good);font-weight:650}.wrong{color:var(--bad);font-weight:650}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:16px 18px 50px}
+a{color:inherit}
+</style>
+</head>
+<body>
+<header>
+  <h1>T20 Forecast</h1>
+  <p>Each match is played 10,000 times by a computer model, ball by ball. These are chances, not certainties.</p>
+  <p class="soft" id="stamp">Loading…</p>
+</header>
+<main>
+  <nav aria-label="Pages">
+    <button data-page="upcoming" aria-pressed="true">Upcoming</button>
+    <button data-page="record" aria-pressed="false">Our record</button>
+    <button data-page="about" aria-pressed="false">How it works</button>
+  </nav>
+  <section id="upcoming"><div class="filter" id="filter"></div><div id="list"></div></section>
+  <section id="record" hidden></section>
+  <section id="about" hidden>
+    <div class="card">
+      <h2>How it works</h2>
+      <p>The model learned from about two million balls of men's T20 cricket. It rates every batter, bowler, ground and league, adjusted for who they played against. A neural network then gives the chance of each outcome on every ball, and a simulator plays the match.</p>
+      <p><b>How good is it?</b> On 2,017 past matches it had not seen (October 2024 to December 2026), it picked 60% of winners in leagues and 75% in national-team matches. In the IPL it did no better than a coin toss.</p>
+      <p><b>Line-ups.</b> Teams are usually confirmed only at the toss. Until then, the model uses each side's last playing XI that we have, so a late change can make a forecast wrong.</p>
+      <p><b>No changing our minds.</b> A prediction is locked before the match day begins anywhere in the world, and it stays in the record whether it was right or wrong.</p>
+      <p>What it does not know: pitch reports, dew, weather, injuries and team news.</p>
+      <p>This is a hobby project for cricket fans. It is not betting advice.</p>
+    </div>
+  </section>
+</main>
+<footer class="soft">
+  <p>Match data: <a href="https://cricsheet.org">Cricsheet</a> (Open Data Commons Attribution License). Fixtures, results and bowling types: <a href="https://en.wikipedia.org">Wikipedia</a> contributors (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>).</p>
+</footer>
+<script>
+// Everything from data.json is written as text, never as HTML.
+const el=(tag,props={},...kids)=>{const n=document.createElement(tag);for(const[k,v]of Object.entries(props))k==='class'?n.className=v:k==='style'?n.style.cssText=v:n.setAttribute(k,v);for(const x of kids.flat())if(x!==null&&x!==undefined&&x!==false)n.append(x);return n};
+const pct=x=>x<.005?'<1%':x>.995?'>99%':Math.round(x*100)+'%';
+const day=s=>new Date(s+'T00:00:00Z').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+const table=(head,rows)=>el('div',{class:'scroll'},el('table',{},el('thead',{},el('tr',{},head.map(h=>el('th',{scope:'col'},h)))),el('tbody',{},rows.map(r=>el('tr',{},r.map(c=>el('td',{},c)))))));
+const who=(name,tag)=>el('span',{},name,tag?el('span',{class:'tag'},tag):null);
+function bar(m){return el('div',{class:'bar',role:'img','aria-label':m.team1+' '+pct(m.win1)+', '+m.team2+' '+pct(1-m.win1)},el('i',{style:'width:'+(m.win1*100)+'%'}))}
+function where(m){return [day(m.date),m.time?m.time+' local time':'',m.ground+(m.city&&m.city!==m.ground?', '+m.city:'')].filter(Boolean).join(' · ')}
+function card(m,leagues){
+  const best=(t,key,label)=>{const a=[...t[key]].sort((x,y)=>y.top-x.top)[0];return a?a.name+' '+pct(a.top):'–'};
+  return el('article',{class:'card'},
+    el('div',{class:'top soft'},el('span',{},leagues[m.league]||m.league),el('span',{},where(m))),
+    el('div',{class:'pair'},el('span',{},m.team1,el('span',{class:'pct'},pct(m.win1))),el('span',{},m.team2,el('span',{class:'pct'},pct(1-m.win1)))),
+    bar(m),
+    m.note?el('p',{class:'soft'},m.note):null,
+    el('details',{},el('summary',{},'Player forecasts'),
+      el('div',{class:'teams'},m.teams.map((t,i)=>el('div',{},
+        el('h2',{},[m.team1,m.team2][i]),
+        el('p',{class:'soft'},'Batting first: about '+t.total[1]+' (usually '+t.total[0]+' to '+t.total[2]+'). Likeliest top scorer: '+best(t,'batting')+'. Line-up not confirmed: from '+day(t.lineup_from)+'.'),
+        table(['Batter','Runs','30+','50+'],t.batting.map(p=>[who(p.name,p.new?'limited data':''),p.runs,pct(p.p30),pct(p.p50)])),
+        table(['Bowler','Wkts','2+','Runs, 4 overs'],t.bowling.map(p=>[who(p.name,p.kind),p.wkts.toFixed(1),pct(p.p2),p.runs4]))
+      ))),
+      el('p',{class:'soft'},'Forecast made '+m.made+'. Runs are the average if he bats.')));
+}
+function showList(d,league){
+  const box=document.getElementById('list');box.replaceChildren();
+  const show=d.upcoming.filter(m=>!league||m.league===league);
+  if(!show.length)box.append(el('div',{class:'card'},el('p',{},'No matches with a forecast right now. New ones appear up to a week before they are played.')));
+  show.forEach(m=>box.append(card(m,d.leagues)));
+}
+function showRecord(d){
+  const s=d.summary,box=document.getElementById('record');
+  if(!d.results.length){box.append(el('div',{class:'card'},el('h2',{},'Nothing to score yet'),el('p',{},'Results appear here after the first predicted matches are played. Every prediction stays, right or wrong.')));return}
+  box.append(el('div',{class:'stats'},
+    el('div',{class:'card'},el('b',{},s.right+' of '+s.judged),'winners picked'),
+    el('div',{class:'card'},el("b",{},s.judged?Math.round(100*s.right/s.judged)+"%":"–"),'right (a coin toss gets 50%)'),
+    el('div',{class:'card'},el('b',{},s.brier===null?'–':s.brier.toFixed(3)),'error of our chances (a coin toss is 0.250, lower is better)')));
+  if(s.judged<50)box.append(el('p',{class:'soft'},'With so few matches, luck still plays a big part in these numbers.'));
+  d.results.forEach(m=>{
+    const pick=m.win1>.5?m.team1:m.team2,ok=m.winner===pick;
+    box.append(el('article',{class:'card'},el('div',{class:'top soft'},el('span',{},d.leagues[m.league]),el('span',{},day(m.date))),
+      el('div',{class:'pair'},el('span',{},m.team1+' ',el('span',{class:'soft'},m.score1||'')),el('span',{},m.team2+' ',el('span',{class:'soft'},m.score2||''))),bar(m),
+      el('p',{},'We said '+pick+' '+pct(Math.max(m.win1,1-m.win1))+'. ',m.winner?el('span',{class:ok?'right':'wrong'},ok?'Right':'Wrong'):'Not scored',': '+m.result+'.')));
+  });
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-pressed',x===b));['upcoming','record','about'].forEach(i=>document.getElementById(i).hidden=i!==b.dataset.page)});
+fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  document.getElementById('stamp').textContent='Updated '+d.updated+'. Ball-by-ball data up to '+d.data_until+'.';
+  const used=[...new Set(d.upcoming.map(m=>m.league))],f=document.getElementById('filter');
+  if(used.length>1)[['','All'],...used.map(k=>[k,d.leagues[k]])].forEach(([k,n])=>{const b=el('button',{'aria-pressed':k===''},n);b.onclick=()=>{f.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));showList(d,k)};f.append(b,' ')});
+  showList(d,'');showRecord(d);
+}).catch(()=>{document.getElementById('stamp').textContent='The forecasts could not be loaded. Please try again in a minute.'});
+</script>
+</body>
+</html>
