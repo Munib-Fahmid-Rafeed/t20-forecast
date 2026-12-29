@@ -65,7 +65,7 @@ a{color:inherit}
       <h2>How it works</h2>
       <p>The model learned from about two million balls of men's T20 cricket. It rates every batter, bowler, ground and league, adjusted for who they played against. A neural network then gives the chance of each outcome on every ball, and a simulator plays the match.</p>
       <p><b>How good is it?</b> On 2,017 past matches it had not seen (October 2024 to December 2026), it picked 60% of winners in leagues and 75% in national-team matches. In the IPL it did no better than a coin toss.</p>
-      <p><b>Line-ups.</b> Teams are usually confirmed only at the toss. Until then, the model uses each side's last playing XI that we have, so a late change can make a forecast wrong.</p>
+      <p><b>Line-ups.</b> Teams are usually confirmed only at the toss. Until then, the model guesses each XI from the team's own past line-ups. “Plays” is the chance that a player is picked, and all other numbers assume that he is. A late change can make a forecast wrong. Leagues that use substitutes let 12 players take part, but the model always picks 11.</p>
       <p><b>No changing our minds.</b> A prediction is locked before the match day begins anywhere in the world, and it stays in the record whether it was right or wrong.</p>
       <p>What it does not know: pitch reports, dew, weather, injuries and team news.</p>
       <p>This is a hobby project for cricket fans. It is not betting advice.</p>
@@ -81,6 +81,7 @@ const el=(tag,props={},...kids)=>{const n=document.createElement(tag);for(const[
 const pct=x=>x<.005?'<1%':x>.995?'>99%':Math.round(x*100)+'%';
 // both sides of one match, rounded so that they always add up to 100%
 const share=(m,first)=>{const a=Math.min(99,Math.max(1,Math.round(m.win1*100)));return (first?a:100-a)+'%'};
+const plays=p=>p.plays===undefined?'–':pct(p.plays);
 const day=s=>new Date(s+'T00:00:00Z').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
 const table=(head,rows)=>el('div',{class:'scroll'},el('table',{},el('thead',{},el('tr',{},head.map(h=>el('th',{scope:'col'},h)))),el('tbody',{},rows.map(r=>el('tr',{},r.map(c=>el('td',{},c)))))));
 const who=(name,tag)=>el('span',{},name,tag?el('span',{class:'tag'},tag):null);
@@ -96,11 +97,11 @@ function card(m,leagues){
     el('details',{},el('summary',{},'Player forecasts'),
       el('div',{class:'teams'},m.teams.map((t,i)=>el('div',{},
         el('h2',{},[m.team1,m.team2][i]),
-        el('p',{class:'soft'},'Batting first: about '+t.total[1]+' (usually '+t.total[0]+' to '+t.total[2]+'). Likeliest top scorer: '+best(t,'batting')+'. Line-up not confirmed: from '+day(t.lineup_from)+'.'),
-        table(['Batter','Runs','30+','50+'],t.batting.map(p=>[who(p.name,p.new?'limited data':''),p.runs,pct(p.p30),pct(p.p50)])),
-        table(['Bowler','Wkts','2+','Runs, 4 overs'],t.bowling.map(p=>[who(p.name,p.kind),p.wkts.toFixed(1),pct(p.p2),p.runs4]))
+        el('p',{class:'soft'},'Batting first: about '+t.total[1]+' (usually '+t.total[0]+' to '+t.total[2]+'). Likeliest top scorer: '+best(t,'batting')+'. Line-up not confirmed: our best guess, using matches up to '+day(t.lineup_from)+'.'),
+        table(['Batter','Plays','Runs','30+','50+'],t.batting.map(p=>[who(p.name,p.new?'limited data':''),plays(p),p.runs,pct(p.p30),pct(p.p50)])),
+        table(['Bowler','Plays','Wkts','2+','Runs, 4 overs'],t.bowling.map(p=>[who(p.name,p.kind),plays(p),p.wkts.toFixed(1),pct(p.p2),p.runs4]))
       ))),
-      el('p',{class:'soft'},'Forecast made '+m.made+'. Runs are the average if he bats.')));
+      el('p',{class:'soft'},'Forecast made '+m.made+'. Plays is his chance of being picked. Runs are the average if he bats.')));
 }
 function showList(d,league){
   const box=document.getElementById('list');box.replaceChildren();

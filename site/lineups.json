@@ -1,0 +1,198 @@
+[
+ {
+  "id": "1545508",
+  "league": "bbl",
+  "date": "2026-12-24",
+  "teams": {
+   "Hobart Hurricanes": [
+    "Will Prestwidge",
+    "Shai Hope",
+    "Beau Webster",
+    "Ben McDermott",
+    "Tim David",
+    "Nikhil Chaudhary",
+    "Nick Hobson",
+    "Rishad Hossain",
+    "Adam Zampa",
+    "Billy Stanlake",
+    "Marcus Bean"
+   ],
+   "Melbourne Renegades": [
+    "Josh Brown",
+    "Jake Fraser-McGurk",
+    "Harry Dixon",
+    "Jonny Bairstow",
+    "Michael Bracewell",
+    "Will Sutherland",
+    "Ben Manenti",
+    "Tom Rogers",
+    "Matt Hennig",
+    "Callum Stow",
+    "Mustafizur Rahman"
+   ]
+  },
+  "sources": [
+   "https://www.tapmad.com/blog/melbourne-renegades-vs-hobart-hurricanes-bbl-match-11/9526-5-0",
+   "https://www.crictracker.com/live-scores/ren-vs-hur-11th-match-t20-big-bash-league-24-dec-2026/full-scorecard/"
+  ]
+ },
+ {
+  "id": "1545509",
+  "league": "bbl",
+  "date": "2026-12-26",
+  "teams": {
+   "Sydney Sixers": [
+    "Oliver Davies",
+    "Josh Philippe",
+    "Lachlan Shaw",
+    "Jack Edwards",
+    "Jordan Silk",
+    "Joel Davies",
+    "Ben Dwarshuis",
+    "Chris Jordan",
+    "Sean Abbott",
+    "Jafer Chohan",
+    "Jake Scott",
+    "Tim Seifert"
+   ],
+   "Brisbane Heat": [
+    "Hugh Weibgen",
+    "Jack Wildermuth",
+    "Tim Robinson",
+    "Nathan McSweeney",
+    "Marnus Labuschagne",
+    "Bevon Jacobs",
+    "Tom Curran",
+    "Gurinder Sandhu",
+    "Thomas Balkin",
+    "Spencer Johnson",
+    "Jimmy Peirson",
+    "Max Bryant"
+   ]
+  },
+  "sources": [
+   "https://www.vavel.com/en/cricket/2026/12/26/1285117-sydney-sixers-vs-brisbane-heat-live-latest-score-wickets-and-big-bash-league-updates.html",
+   "https://www.crictracker.com/live-scores/six-vs-hea-12th-match-t20-big-bash-league-26-dec-2026/full-scorecard/",
+   "https://www.cricketworld.com/cricket/sydney-sixers-vs-brisbane-heat/match/scorecard/98526"
+  ]
+ },
+ {
+  "id": "1545510",
+  "league": "bbl",
+  "date": "2026-12-26",
+  "teams": {
+   "Melbourne Stars": [
+    "Sam Harper",
+    "Thomas Rogers",
+    "Hilton Cartwright",
+    "Blake Macdonald",
+    "Matthew Spoors",
+    "Glenn Maxwell",
+    "Jamie Overton",
+    "Craig Overton",
+    "Liam Hatcher",
+    "Peter Siddle",
+    "Macalister Wright",
+    "Finn Allen"
+   ],
+   "Perth Scorchers": [
+    "Mitchell Marsh",
+    "Cooper Connolly",
+    "Zak Crawley",
+    "Aaron Hardie",
+    "Ashton Turner",
+    "Will Malajczuk",
+    "Ashton Agar",
+    "Jhye Richardson",
+    "Lance Morris",
+    "Mahli Beardman",
+    "Joel Curtis",
+    "Aneurin Donald"
+   ]
+  },
+  "sources": [
+   "https://www.vavel.com/en/cricket/2026/12/26/1285146-perth-scorchers-vs-melbourne-stars-live-latest-score-wickets-and-big-bash-league-updates.html",
+   "https://crex.com/cricket-live-score/mls-vs-prs-13th-t20-big-bash-league-2026-27-match-updates-130D/match-scorecard",
+   "https://www.cricketworld.com/cricket/perth-scorchers-vs-melbourne-stars/match/scorecard/98527",
+   "https://www.thetopbookies11.com/live-cricket-scores/scorecard/a-rz--cricket--Dk2089614176199794703"
+  ]
+ },
+ {
+  "id": "1545511",
+  "league": "bbl",
+  "date": "2026-12-27",
+  "teams": {
+   "Sydney Thunder": [
+    "David Warner",
+    "Cameron Bancroft",
+    "Matthew Gilkes",
+    "Sam Billings",
+    "Hugo Burdon",
+    "Aidan O'Connor",
+    "Chris Green",
+    "Daniel Sams",
+    "Tom Andrews",
+    "Lockie Ferguson",
+    "Trent Boult"
+   ],
+   "Melbourne Renegades": [
+    "Jake Fraser-McGurk",
+    "Harry Dixon",
+    "Jonny Bairstow",
+    "Michael Bracewell",
+    "Will Sutherland",
+    "Ben Manenti",
+    "Tom Rogers",
+    "Matt Hennig",
+    "Callum Stow",
+    "Mustafizur Rahman",
+    "Harry Manenti",
+    "Josh Brown"
+   ]
+  },
+  "sources": [
+   "https://www.vavel.com/en/cricket/2026/12/27/1285218-sydney-thunder-vs-melbourne-renegades-live-latest-score-wickets-and-big-bash-league-updates.html",
+   "https://www.crictracker.com/live-scores/thu-vs-ren-14th-match-t20-big-bash-league-27-dec-2026/full-scorecard/"
+  ]
+ },
+ {
+  "id": "1545512",
+  "league": "bbl",
+  "date": "2026-12-28",
+  "teams": {
+   "Brisbane Heat": [
+    "Hugh Weibgen",
+    "Tim Robinson",
+    "Nathan McSweeney",
+    "Marnus Labuschagne",
+    "Bevon Jacobs",
+    "Jack Wildermuth",
+    "Tom Curran",
+    "Xavier Bartlett",
+    "Spencer Johnson",
+    "Callum Vidler",
+    "Jimmy Peirson",
+    "Max Bryant"
+   ],
+   "Adelaide Strikers": [
+    "Matthew Short",
+    "Ben Stokes",
+    "Mackenzie Harvey",
+    "Liam Scott",
+    "Mark Chapman",
+    "Jerrssis Wadia",
+    "Lachlan Bangs",
+    "Nathan McAndrew",
+    "Haris Rauf",
+    "Lloyd Pope",
+    "Harry Nielsen",
+    "Jason Sangha"
+   ]
+  },
+  "sources": [
+   "https://www.vavel.com/en/cricket/2026/12/28/1285302-brisbane-heat-vs-adelaide-strikers-live-latest-score-wickets-and-big-bash-league-updates.html",
+   "https://www.crictracker.com/live-scores/hea-vs-str-15th-match-t20-big-bash-league-28-dec-2026/full-scorecard/",
+   "https://globalsportsarchive.com/match/cricket/2026-12-28/brisbane-heat-vs-adelaide-strikers/4613987/"
+  ]
+ }
+]

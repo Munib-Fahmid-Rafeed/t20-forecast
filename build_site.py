@@ -14,6 +14,7 @@ import joblib
 import numpy as np
 import pandas as pd
 
+import lineups
 import site_fixtures
 import step5_ratings
 import step11_simulate as sim
@@ -71,19 +72,26 @@ def team_name(name, league, matches):
 def predict(coming):
     """Win chances and player forecasts for a list of matches."""
     matches, bat, bowl, names, balls = step5_ratings.load_tables()
-    when = matches.set_index("match_id")["date"]
-    names = names.assign(when=names["match_id"].map(when))
+    selector = lineups.Selector(names, matches)
+    for problem in selector.problems:
+        print("  line-ups:", problem)
+    label = names.drop_duplicates("player_id", keep="last").set_index("player_id")["player"].to_dict()
+    recent = bowl[bowl["match_id"].isin(matches[matches["date"] >= matches["date"].max() - pd.Timedelta(days=900)]["match_id"])]
+    named = names[names["match_id"].isin(set(recent["match_id"]))].groupby("player_id").size()
+    bowls = (recent.groupby("player_id")["balls"].sum() / named).fillna(0).to_dict()
     rows, extra, info = [], [], {}
     for k, m in enumerate(coming):
         mid, date = f"NEXT{k}", pd.Timestamp(m["date"])
         teams, squad, dates = [team_name(t, m["league"], matches) for t in (m["team1"], m["team2"])], [], []
+        chance = {}
         for t in teams:
-            past = names[(names["team"] == t) & (names["league"] == m["league"]) & (names["when"] < date)]
-            if past.empty:
+            guess = selector.likely(m["league"], t, date, bowls)
+            if guess is None:
                 break
-            last = past.sort_values(["when", "match_id"])["match_id"].iloc[-1]
-            squad += [(t, r.player_id, r.player) for r in past[past["match_id"] == last].itertuples()]
-            dates.append(when[last])
+            odds, xi, last = guess
+            chance.update({(t, i): c for i, c in odds.items()})
+            squad += [(t, i, label.get(i, i.removeprefix("new:"))) for i in xi]
+            dates.append(last)
         if len(dates) < 2:
             print(f"  skipped, no past line-up: {m['team1']} v {m['team2']}")
             continue
@@ -91,11 +99,11 @@ def predict(coming):
         row.update(match_id=mid, league=m["league"], date=date, venue=ground_name(m, matches), team1=teams[0], team2=teams[1])
         rows.append(row)
         extra += [dict(match_id=mid, league=m["league"], date=m["date"], team=t, player_id=i, player=n) for t, i, n in squad]
-        info[mid] = (m, teams, dates, row["venue"])
+        info[mid] = (m, teams, dates, row["venue"], chance)
     if not rows:
         return {}
     tables = (pd.concat([matches, pd.DataFrame(rows)], ignore_index=True), bat, bowl,
-              pd.concat([names.drop(columns="when"), pd.DataFrame(extra)], ignore_index=True), balls)
+              pd.concat([names, pd.DataFrame(extra)], ignore_index=True), balls)
     f = step5_ratings.build_features(tables)
     whole = pd.read_csv(step5_ratings.TABLES / "balls.csv.gz", usecols=["match_id", "bowler_id", "innings", "over"],
                         dtype={"match_id": str, "bowler_id": str})
@@ -109,7 +117,7 @@ def predict(coming):
     types = step5_ratings.load_types()
     out = {}
     for k, mid in enumerate(ids):
-        m, teams, dates, venue = info[mid]
+        m, teams, dates, venue, chance = info[mid]
         r = sim.simulate(net, {n: v[k:k + 1] for n, v in data.items()}, SIMULATIONS, seed=1)
         order, who = sides[k]
         flip = order.index(teams[0])
@@ -129,10 +137,10 @@ def predict(coming):
             kind = lambda i: types.get(i, (.4, "", ""))[1] or ("spin" if types.get(i, (.4,))[0] > .85 else "pace" if types.get(i, (.4,))[0] < .15 else "")
             entry["teams"].append(dict(
                 name=t, lineup_from=str(seen.date()), total=[int(lo), int(mid_), int(hi)],
-                batting=[dict(name=x.player, runs=round(float(x.p_runs)), p30=round(float(x.p_run30), 2), p50=round(float(x.p_run50), 2),
+                batting=[dict(name=x.player, plays=round(float(chance.get((t, i), 0)), 2), runs=round(float(x.p_runs)), p30=round(float(x.p_run30), 2), p50=round(float(x.p_run50), 2),
                               top=round(float(best_bat.get(i, 0)), 2), new=bool(x.career_matches < 5))
                          for i, x in zip(p.index, p.itertuples()) if x.p_bats >= 0.5],
-                bowling=[dict(name=x.player, wkts=round(float(x.p_wickets), 1), p2=round(float(x.p_wkt2), 2),
+                bowling=[dict(name=x.player, plays=round(float(chance.get((t, i), 0)), 2), wkts=round(float(x.p_wickets), 1), p2=round(float(x.p_wkt2), 2),
                               runs4=round(24 * float(x.p_conceded) / max(float(x.p_overs), 6)), kind=kind(i),
                               top=round(float(best_bowl.get(i, 0)), 2))
                          for i, x in sorted(zip(p.index, p.itertuples()), key=lambda q: -q[1].p_wickets) if x.p_bowls >= 0.5]))
@@ -163,6 +171,16 @@ def update(record, fixtures, now, forecast=predict):
             entry["made"] = now.strftime("%Y-%m-%d %H:%M UTC")
             record[key] = entry
     return record
+
+
+def wanted_lineups(fixtures, now):
+    """Matches of the last ten days whose line-ups neither Cricsheet nor site/lineups.json has."""
+    have = set(pd.read_csv(step5_ratings.TABLES / "matches.csv", usecols=["match_id"], dtype=str)["match_id"])
+    if lineups.REPORTED.exists():
+        have |= {str(m["id"]) for m in json.loads(lineups.REPORTED.read_text(encoding="utf-8"))}
+    since = (now - dt.timedelta(days=10)).date()
+    return [{k: m[k] for k in ("id", "league", "date", "team1", "team2", "ground", "result")} for m in fixtures
+            if m["result"] and m["winner"] and dt.date.fromisoformat(m["date"]) >= since and m["id"] not in have][::-1]
 
 
 def write_site(record, now, data_until):
@@ -204,9 +222,12 @@ def main():
     if not fixtures:
         raise SystemExit("No fixtures found. The website was left as it is.")
     record = json.loads(RECORD.read_text(encoding="utf-8")) if RECORD.exists() else {}
+    record.pop("_wanted_lineups", None)
     record = update(record, fixtures, NOW)
     RECORD.parent.mkdir(exist_ok=True)
-    RECORD.write_text(json.dumps(record, ensure_ascii=False, indent=1), encoding="utf-8")
+    # the daily search for line-ups reads "_wanted_lineups" to know which matches to look for
+    saved = {"_wanted_lineups": wanted_lineups(fixtures, NOW), **record}
+    RECORD.write_text(json.dumps(saved, ensure_ascii=False, indent=1), encoding="utf-8")
     until = pd.read_csv(step5_ratings.TABLES / "matches.csv", usecols=["date"])["date"].max()
     write_site(record, NOW, dt.date.fromisoformat(until).strftime("%d %b %Y"))
 
