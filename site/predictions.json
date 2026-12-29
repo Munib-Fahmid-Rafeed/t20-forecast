@@ -1,4 +1,24 @@
 {
+ "_wanted_lineups": [
+  {
+   "id": "1545507",
+   "league": "bbl",
+   "date": "2026-12-23",
+   "team1": "Sydney Thunder",
+   "team2": "Adelaide Strikers",
+   "ground": "Adelaide Oval",
+   "result": "Adelaide Strikers won by 4 wickets"
+  },
+  {
+   "id": "1545506",
+   "league": "bbl",
+   "date": "2026-12-22",
+   "team1": "Melbourne Renegades",
+   "team2": "Sydney Sixers",
+   "ground": "Sydney Cricket Ground",
+   "result": "Melbourne Renegades win by 25 runs"
+  }
+ ],
  "1545514": {
   "id": "1545514",
   "league": "bbl",
@@ -13,11 +33,11 @@
   "score1": "",
   "score2": "",
   "ground_used": "Perth Stadium",
-  "win1": 0.609,
+  "win1": 0.63,
   "teams": [
    {
     "name": "Perth Scorchers",
-    "lineup_from": "2026-12-20",
+    "lineup_from": "2026-12-26",
     "total": [
      133,
      176,
@@ -26,30 +46,34 @@
     "batting": [
      {
       "name": "MR Marsh",
+      "plays": 0.94,
       "runs": 33,
       "p30": 0.43,
       "p50": 0.24,
-      "top": 0.27,
+      "top": 0.26,
       "new": false
      },
      {
       "name": "AHT Donald",
+      "plays": 0.83,
       "runs": 27,
-      "p30": 0.3,
+      "p30": 0.31,
       "p50": 0.12,
       "top": 0.17,
       "new": false
      },
      {
       "name": "C Connolly",
+      "plays": 0.94,
       "runs": 24,
       "p30": 0.34,
       "p50": 0.14,
-      "top": 0.19,
+      "top": 0.18,
       "new": false
      },
      {
       "name": "Z Crawley",
+      "plays": 0.83,
       "runs": 25,
       "p30": 0.32,
       "p50": 0.15,
@@ -58,38 +82,34 @@
      },
      {
       "name": "AM Hardie",
+      "plays": 0.94,
       "runs": 22,
       "p30": 0.28,
       "p50": 0.12,
-      "top": 0.12,
+      "top": 0.11,
       "new": false
      },
      {
       "name": "AJ Turner",
+      "plays": 0.94,
       "runs": 21,
-      "p30": 0.25,
+      "p30": 0.26,
       "p50": 0.09,
       "top": 0.08,
       "new": false
      },
      {
-      "name": "JL Curtis",
-      "runs": 11,
-      "p30": 0.11,
-      "p50": 0.02,
-      "top": 0.02,
-      "new": true
-     },
-     {
       "name": "W Malajczuk",
+      "plays": 0.83,
       "runs": 15,
       "p30": 0.12,
       "p50": 0.02,
-      "top": 0.01,
+      "top": 0.03,
       "new": true
      },
      {
       "name": "AC Agar",
+      "plays": 0.84,
       "runs": 9,
       "p30": 0.07,
       "p50": 0.01,
@@ -100,14 +120,16 @@
     "bowling": [
      {
       "name": "JA Richardson",
+      "plays": 0.89,
       "wkts": 1.3,
-      "p2": 0.39,
+      "p2": 0.38,
       "runs4": 33,
       "kind": "right-arm pace",
-      "top": 0.23
+      "top": 0.21
      },
      {
       "name": "LR Morris",
+      "plays": 0.83,
       "wkts": 1.3,
       "p2": 0.38,
       "runs4": 34,
@@ -116,49 +138,54 @@
      },
      {
       "name": "M Beardman",
+      "plays": 0.83,
       "wkts": 1.2,
-      "p2": 0.33,
+      "p2": 0.32,
       "runs4": 34,
       "kind": "right-arm pace",
-      "top": 0.2
+      "top": 0.21
      },
      {
       "name": "AC Agar",
+      "plays": 0.84,
       "wkts": 1.0,
-      "p2": 0.26,
-      "runs4": 30,
+      "p2": 0.27,
+      "runs4": 31,
       "kind": "left-arm orthodox",
-      "top": 0.15
+      "top": 0.16
      },
      {
       "name": "AM Hardie",
+      "plays": 0.94,
       "wkts": 0.9,
       "p2": 0.23,
       "runs4": 34,
       "kind": "right-arm pace",
-      "top": 0.1
+      "top": 0.12
      },
      {
       "name": "C Connolly",
+      "plays": 0.94,
       "wkts": 0.8,
       "p2": 0.18,
-      "runs4": 30,
+      "runs4": 31,
       "kind": "left-arm orthodox",
-      "top": 0.04
+      "top": 0.05
      }
     ]
    },
    {
     "name": "Sydney Thunder",
-    "lineup_from": "2026-12-19",
+    "lineup_from": "2026-12-27",
     "total": [
-     124,
-     163,
+     121,
+     162,
      202
     ],
     "batting": [
      {
       "name": "DA Warner",
+      "plays": 0.9,
       "runs": 33,
       "p30": 0.45,
       "p50": 0.29,
@@ -166,74 +193,65 @@
       "new": false
      },
      {
-      "name": "S Konstas",
-      "runs": 21,
-      "p30": 0.27,
-      "p50": 0.11,
-      "top": 0.16,
-      "new": false
-     },
-     {
       "name": "M Gilkes",
+      "plays": 0.94,
       "runs": 21,
       "p30": 0.28,
       "p50": 0.11,
-      "top": 0.15,
+      "top": 0.17,
       "new": false
      },
      {
       "name": "CT Bancroft",
+      "plays": 0.88,
       "runs": 23,
       "p30": 0.31,
       "p50": 0.13,
-      "top": 0.16,
+      "top": 0.18,
       "new": false
      },
      {
       "name": "SW Billings",
+      "plays": 0.94,
       "runs": 22,
       "p30": 0.28,
       "p50": 0.12,
-      "top": 0.13,
-      "new": false
-     },
-     {
-      "name": "JJ Bazley",
-      "runs": 13,
-      "p30": 0.1,
-      "p50": 0.03,
-      "top": 0.05,
+      "top": 0.16,
       "new": false
      },
      {
       "name": "DR Sams",
+      "plays": 0.94,
       "runs": 13,
       "p30": 0.11,
       "p50": 0.03,
-      "top": 0.05,
+      "top": 0.1,
       "new": false
      },
      {
       "name": "CJ Green",
+      "plays": 0.94,
       "runs": 13,
       "p30": 0.1,
       "p50": 0.03,
-      "top": 0.03,
+      "top": 0.07,
       "new": false
      },
      {
       "name": "TD Andrews",
+      "plays": 0.75,
       "runs": 7,
       "p30": 0.03,
       "p50": 0.0,
-      "top": 0.01,
+      "top": 0.03,
       "new": false
      }
     ],
     "bowling": [
      {
       "name": "TA Boult",
-      "wkts": 1.2,
+      "plays": 0.86,
+      "wkts": 1.3,
       "p2": 0.4,
       "runs4": 35,
       "kind": "left-arm pace",
@@ -241,48 +259,53 @@
      },
      {
       "name": "LH Ferguson",
+      "plays": 0.86,
       "wkts": 1.2,
-      "p2": 0.37,
+      "p2": 0.38,
       "runs4": 36,
       "kind": "right-arm pace",
       "top": 0.21
      },
      {
       "name": "DR Sams",
+      "plays": 0.94,
       "wkts": 1.1,
-      "p2": 0.33,
+      "p2": 0.34,
       "runs4": 37,
       "kind": "left-arm pace",
       "top": 0.2
      },
      {
       "name": "CJ Green",
+      "plays": 0.94,
       "wkts": 0.9,
-      "p2": 0.22,
+      "p2": 0.23,
       "runs4": 32,
       "kind": "off spin",
-      "top": 0.16
+      "top": 0.17
      },
      {
       "name": "TD Andrews",
+      "plays": 0.75,
       "wkts": 0.9,
       "p2": 0.22,
       "runs4": 33,
       "kind": "left-arm orthodox",
-      "top": 0.11
+      "top": 0.13
      },
      {
-      "name": "JJ Bazley",
+      "name": "AP O'Connor",
+      "plays": 0.67,
       "wkts": 0.8,
-      "p2": 0.23,
-      "runs4": 37,
-      "kind": "right-arm pace",
-      "top": 0.09
+      "p2": 0.19,
+      "runs4": 38,
+      "kind": "",
+      "top": 0.05
      }
     ]
    }
   ],
-  "made": "2026-12-29 06:15 UTC"
+  "made": "2026-12-29 06:27 UTC"
  },
  "1545515": {
   "id": "1545515",
@@ -298,27 +321,29 @@
   "score1": "",
   "score2": "",
   "ground_used": "Adelaide Oval",
-  "win1": 0.446,
+  "win1": 0.479,
   "teams": [
    {
     "name": "Adelaide Strikers",
-    "lineup_from": "2026-12-18",
+    "lineup_from": "2026-12-28",
     "total": [
      131,
-     172,
-     212
+     174,
+     214
     ],
     "batting": [
      {
       "name": "MW Short",
+      "plays": 0.94,
       "runs": 27,
       "p30": 0.37,
       "p50": 0.19,
-      "top": 0.23,
+      "top": 0.24,
       "new": false
      },
      {
       "name": "JJS Sangha",
+      "plays": 0.91,
       "runs": 22,
       "p30": 0.3,
       "p50": 0.12,
@@ -326,23 +351,26 @@
       "new": false
      },
      {
-      "name": "MW Harvey",
-      "runs": 20,
-      "p30": 0.26,
-      "p50": 0.09,
-      "top": 0.14,
-      "new": false
-     },
-     {
       "name": "BA Stokes",
+      "plays": 0.86,
       "runs": 23,
-      "p30": 0.28,
+      "p30": 0.29,
       "p50": 0.12,
       "top": 0.14,
       "new": false
      },
      {
+      "name": "MW Harvey",
+      "plays": 0.88,
+      "runs": 20,
+      "p30": 0.26,
+      "p50": 0.09,
+      "top": 0.15,
+      "new": false
+     },
+     {
       "name": "L Scott",
+      "plays": 0.94,
       "runs": 22,
       "p30": 0.29,
       "p50": 0.11,
@@ -351,6 +379,7 @@
      },
      {
       "name": "MS Chapman",
+      "plays": 0.86,
       "runs": 22,
       "p30": 0.29,
       "p50": 0.09,
@@ -359,6 +388,7 @@
      },
      {
       "name": "J Wadia",
+      "plays": 0.88,
       "runs": 13,
       "p30": 0.12,
       "p50": 0.03,
@@ -367,6 +397,7 @@
      },
      {
       "name": "L Bangs",
+      "plays": 0.86,
       "runs": 11,
       "p30": 0.09,
       "p50": 0.02,
@@ -375,6 +406,7 @@
      },
      {
       "name": "HJ Nielsen",
+      "plays": 0.85,
       "runs": 12,
       "p30": 0.1,
       "p50": 0.01,
@@ -385,89 +417,90 @@
     "bowling": [
      {
       "name": "Haris Rauf",
-      "wkts": 1.3,
+      "plays": 0.86,
+      "wkts": 1.4,
       "p2": 0.44,
       "runs4": 36,
       "kind": "right-arm pace",
       "top": 0.24
      },
      {
-      "name": "HTRY Thornton",
-      "wkts": 1.1,
-      "p2": 0.33,
-      "runs4": 37,
-      "kind": "right-arm pace",
-      "top": 0.19
-     },
-     {
       "name": "L Pope",
-      "wkts": 1.0,
-      "p2": 0.25,
+      "plays": 0.94,
+      "wkts": 1.1,
+      "p2": 0.28,
       "runs4": 33,
       "kind": "leg spin",
-      "top": 0.18
+      "top": 0.21
      },
      {
       "name": "BA Stokes",
-      "wkts": 0.9,
-      "p2": 0.25,
-      "runs4": 35,
+      "plays": 0.86,
+      "wkts": 1.0,
+      "p2": 0.27,
+      "runs4": 36,
       "kind": "right-arm pace",
-      "top": 0.12
+      "top": 0.15
      },
      {
       "name": "L Bangs",
+      "plays": 0.86,
       "wkts": 0.9,
-      "p2": 0.22,
+      "p2": 0.23,
       "runs4": 39,
       "kind": "pace",
-      "top": 0.11
+      "top": 0.14
      },
      {
       "name": "L Scott",
+      "plays": 0.94,
       "wkts": 0.9,
-      "p2": 0.22,
-      "runs4": 38,
+      "p2": 0.23,
+      "runs4": 37,
       "kind": "right-arm pace",
-      "top": 0.06
+      "top": 0.09
      },
      {
       "name": "J Wadia",
-      "wkts": 0.8,
-      "p2": 0.19,
+      "plays": 0.88,
+      "wkts": 0.9,
+      "p2": 0.21,
       "runs4": 31,
       "kind": "left-arm orthodox",
-      "top": 0.06
+      "top": 0.1
      },
      {
       "name": "MW Short",
+      "plays": 0.94,
       "wkts": 0.7,
-      "p2": 0.15,
+      "p2": 0.16,
       "runs4": 33,
       "kind": "off spin",
-      "top": 0.05
+      "top": 0.06
      }
     ]
    },
    {
     "name": "Melbourne Stars",
-    "lineup_from": "2026-12-21",
+    "lineup_from": "2026-12-26",
     "total": [
-     137,
-     178,
-     218
+     136,
+     177,
+     216
     ],
     "batting": [
      {
-      "name": "PI Walter",
-      "runs": 24,
-      "p30": 0.32,
-      "p50": 0.14,
-      "top": 0.21,
+      "name": "TF Rogers",
+      "plays": 0.77,
+      "runs": 22,
+      "p30": 0.3,
+      "p50": 0.11,
+      "top": 0.18,
       "new": false
      },
      {
       "name": "SB Harper",
+      "plays": 0.94,
       "runs": 25,
       "p30": 0.32,
       "p50": 0.14,
@@ -476,6 +509,7 @@
      },
      {
       "name": "M Wright",
+      "plays": 0.83,
       "runs": 22,
       "p30": 0.29,
       "p50": 0.11,
@@ -484,6 +518,7 @@
      },
      {
       "name": "BD Macdonald",
+      "plays": 0.84,
       "runs": 17,
       "p30": 0.19,
       "p50": 0.06,
@@ -492,14 +527,16 @@
      },
      {
       "name": "HWR Cartwright",
+      "plays": 0.94,
       "runs": 21,
       "p30": 0.26,
       "p50": 0.08,
-      "top": 0.14,
+      "top": 0.15,
       "new": false
      },
      {
       "name": "GJ Maxwell",
+      "plays": 0.94,
       "runs": 22,
       "p30": 0.28,
       "p50": 0.08,
@@ -508,14 +545,16 @@
      },
      {
       "name": "M Spoors",
+      "plays": 0.83,
       "runs": 16,
       "p30": 0.18,
       "p50": 0.05,
-      "top": 0.03,
+      "top": 0.04,
       "new": false
      },
      {
       "name": "J Overton",
+      "plays": 0.83,
       "runs": 10,
       "p30": 0.07,
       "p50": 0.01,
@@ -524,6 +563,7 @@
      },
      {
       "name": "C Overton",
+      "plays": 0.83,
       "runs": 9,
       "p30": 0.05,
       "p50": 0.01,
@@ -534,56 +574,53 @@
     "bowling": [
      {
       "name": "PM Siddle",
+      "plays": 0.94,
       "wkts": 1.3,
-      "p2": 0.39,
+      "p2": 0.38,
       "runs4": 34,
       "kind": "right-arm pace",
-      "top": 0.23
+      "top": 0.22
      },
      {
       "name": "C Overton",
+      "plays": 0.83,
       "wkts": 1.3,
-      "p2": 0.38,
+      "p2": 0.37,
       "runs4": 34,
       "kind": "right-arm pace",
       "top": 0.17
      },
      {
-      "name": "J Overton",
-      "wkts": 1.1,
-      "p2": 0.3,
+      "name": "LC Hatcher",
+      "plays": 0.64,
+      "wkts": 1.2,
+      "p2": 0.34,
       "runs4": 36,
       "kind": "right-arm pace",
       "top": 0.21
      },
      {
-      "name": "T Murphy",
-      "wkts": 0.9,
-      "p2": 0.21,
-      "runs4": 32,
-      "kind": "off spin",
-      "top": 0.11
-     },
-     {
-      "name": "PI Walter",
-      "wkts": 0.8,
-      "p2": 0.22,
-      "runs4": 37,
-      "kind": "left-arm pace",
-      "top": 0.16
+      "name": "J Overton",
+      "plays": 0.83,
+      "wkts": 1.1,
+      "p2": 0.32,
+      "runs4": 36,
+      "kind": "right-arm pace",
+      "top": 0.22
      },
      {
       "name": "GJ Maxwell",
+      "plays": 0.94,
       "wkts": 0.7,
       "p2": 0.17,
       "runs4": 31,
       "kind": "off spin",
-      "top": 0.06
+      "top": 0.07
      }
     ]
    }
   ],
-  "made": "2026-12-29 06:15 UTC"
+  "made": "2026-12-29 06:27 UTC"
  },
  "1545516": {
   "id": "1545516",
@@ -599,141 +636,148 @@
   "score1": "",
   "score2": "",
   "ground_used": "Melbourne Cricket Ground",
-  "win1": 0.496,
+  "win1": 0.482,
   "teams": [
    {
     "name": "Melbourne Renegades",
-    "lineup_from": "2026-12-12",
+    "lineup_from": "2026-12-27",
     "total": [
-     129,
-     174,
-     220
+     121,
+     168,
+     214
     ],
     "batting": [
      {
       "name": "J Brown",
-      "runs": 26,
-      "p30": 0.33,
+      "plays": 0.93,
+      "runs": 25,
+      "p30": 0.34,
       "p50": 0.15,
-      "top": 0.18,
-      "new": false
-     },
-     {
-      "name": "CA Lynn",
-      "runs": 30,
-      "p30": 0.4,
-      "p50": 0.21,
-      "top": 0.24,
+      "top": 0.19,
       "new": false
      },
      {
       "name": "J Fraser-McGurk",
+      "plays": 0.93,
       "runs": 21,
       "p30": 0.29,
       "p50": 0.1,
-      "top": 0.13,
+      "top": 0.16,
       "new": false
      },
      {
       "name": "JM Bairstow",
+      "plays": 0.82,
       "runs": 27,
       "p30": 0.36,
-      "p50": 0.16,
-      "top": 0.17,
+      "p50": 0.15,
+      "top": 0.22,
       "new": false
      },
      {
       "name": "MG Bracewell",
+      "plays": 0.82,
       "runs": 17,
       "p30": 0.17,
       "p50": 0.05,
-      "top": 0.13,
+      "top": 0.18,
       "new": false
      },
      {
       "name": "HT Dixon",
+      "plays": 0.81,
       "runs": 12,
       "p30": 0.11,
       "p50": 0.03,
-      "top": 0.05,
+      "top": 0.07,
       "new": false
      },
      {
       "name": "W Sutherland",
+      "plays": 0.93,
       "runs": 15,
       "p30": 0.14,
       "p50": 0.04,
-      "top": 0.05,
+      "top": 0.09,
       "new": false
      },
      {
       "name": "BAD Manenti",
+      "plays": 0.82,
       "runs": 12,
       "p30": 0.09,
       "p50": 0.02,
-      "top": 0.03,
+      "top": 0.05,
       "new": false
      },
      {
       "name": "TS Rogers",
+      "plays": 0.82,
       "runs": 9,
       "p30": 0.06,
       "p50": 0.01,
-      "top": 0.01,
+      "top": 0.03,
       "new": false
      },
      {
       "name": "M Hennig",
-      "runs": 8,
+      "plays": 0.82,
+      "runs": 7,
       "p30": 0.05,
       "p50": 0.01,
-      "top": 0.0,
+      "top": 0.01,
       "new": true
      }
     ],
     "bowling": [
      {
-      "name": "TS Rogers",
-      "wkts": 1.2,
-      "p2": 0.37,
-      "runs4": 36,
-      "kind": "right-arm pace",
+      "name": "Mustafizur Rahman",
+      "plays": 0.69,
+      "wkts": 1.3,
+      "p2": 0.38,
+      "runs4": 32,
+      "kind": "left-arm pace",
       "top": 0.23
      },
      {
-      "name": "B Doggett",
-      "wkts": 1.1,
-      "p2": 0.3,
-      "runs4": 35,
+      "name": "TS Rogers",
+      "plays": 0.82,
+      "wkts": 1.2,
+      "p2": 0.36,
+      "runs4": 36,
       "kind": "right-arm pace",
-      "top": 0.18
+      "top": 0.22
      },
      {
       "name": "W Sutherland",
+      "plays": 0.93,
       "wkts": 1.0,
-      "p2": 0.26,
+      "p2": 0.25,
       "runs4": 36,
       "kind": "right-arm pace",
-      "top": 0.17
-     },
-     {
-      "name": "C Stow",
-      "wkts": 0.9,
-      "p2": 0.22,
-      "runs4": 32,
-      "kind": "spin",
       "top": 0.15
      },
      {
+      "name": "C Stow",
+      "plays": 0.85,
+      "wkts": 0.9,
+      "p2": 0.21,
+      "runs4": 32,
+      "kind": "spin",
+      "top": 0.13
+     },
+     {
       "name": "M Hennig",
+      "plays": 0.82,
       "wkts": 0.9,
       "p2": 0.2,
       "runs4": 37,
       "kind": "",
-      "top": 0.07
+      "top": 0.06
      },
      {
       "name": "BAD Manenti",
+      "plays": 0.82,
       "wkts": 0.8,
       "p2": 0.18,
       "runs4": 32,
@@ -742,6 +786,7 @@
      },
      {
       "name": "MG Bracewell",
+      "plays": 0.82,
       "wkts": 0.8,
       "p2": 0.18,
       "runs4": 34,
@@ -752,55 +797,61 @@
    },
    {
     "name": "Sydney Sixers",
-    "lineup_from": "2026-12-19",
+    "lineup_from": "2026-12-26",
     "total": [
-     133,
-     174,
-     216
+     129,
+     169,
+     212
     ],
     "batting": [
      {
       "name": "TL Seifert",
-      "runs": 30,
+      "plays": 0.8,
+      "runs": 29,
       "p30": 0.37,
       "p50": 0.19,
-      "top": 0.24,
+      "top": 0.25,
       "new": false
      },
      {
       "name": "JR Philippe",
-      "runs": 26,
-      "p30": 0.35,
+      "plays": 0.93,
+      "runs": 25,
+      "p30": 0.34,
       "p50": 0.16,
-      "top": 0.22,
+      "top": 0.21,
       "new": false
      },
      {
       "name": "O Davies",
+      "plays": 0.8,
       "runs": 21,
-      "p30": 0.28,
-      "p50": 0.11,
+      "p30": 0.27,
+      "p50": 0.1,
       "top": 0.15,
       "new": false
      },
      {
       "name": "JC Silk",
+      "plays": 0.8,
       "runs": 19,
-      "p30": 0.23,
+      "p30": 0.22,
       "p50": 0.07,
       "top": 0.15,
       "new": false
      },
      {
       "name": "L Shaw",
-      "runs": 18,
-      "p30": 0.2,
+      "plays": 0.88,
+      "runs": 17,
+      "p30": 0.19,
       "p50": 0.06,
-      "top": 0.1,
+      "top": 0.09,
       "new": false
      },
      {
       "name": "J Edwards",
+      "plays": 0.93,
       "runs": 15,
       "p30": 0.14,
       "p50": 0.04,
@@ -809,82 +860,73 @@
      },
      {
       "name": "JD Davies",
-      "runs": 13,
+      "plays": 0.93,
+      "runs": 12,
       "p30": 0.11,
       "p50": 0.03,
       "top": 0.04,
       "new": false
      },
      {
-      "name": "H Kerr",
-      "runs": 9,
-      "p30": 0.06,
-      "p50": 0.01,
-      "top": 0.02,
-      "new": false
-     },
-     {
       "name": "BJ Dwarshuis",
+      "plays": 0.89,
       "runs": 9,
       "p30": 0.05,
       "p50": 0.01,
-      "top": 0.01,
+      "top": 0.03,
       "new": false
      }
     ],
     "bowling": [
      {
       "name": "SA Abbott",
-      "wkts": 1.3,
-      "p2": 0.39,
-      "runs4": 36,
+      "plays": 0.9,
+      "wkts": 1.4,
+      "p2": 0.41,
+      "runs4": 35,
       "kind": "right-arm pace",
-      "top": 0.21
+      "top": 0.22
      },
      {
       "name": "BJ Dwarshuis",
-      "wkts": 1.2,
+      "plays": 0.89,
+      "wkts": 1.4,
       "p2": 0.4,
-      "runs4": 35,
+      "runs4": 34,
       "kind": "left-arm pace",
-      "top": 0.2
-     },
-     {
-      "name": "H Kerr",
-      "wkts": 1.1,
-      "p2": 0.33,
-      "runs4": 36,
-      "kind": "left-arm pace",
-      "top": 0.18
+      "top": 0.21
      },
      {
       "name": "J Edwards",
-      "wkts": 1.0,
-      "p2": 0.27,
-      "runs4": 36,
+      "plays": 0.93,
+      "wkts": 1.1,
+      "p2": 0.31,
+      "runs4": 35,
       "kind": "right-arm pace",
-      "top": 0.14
+      "top": 0.19
      },
      {
       "name": "JA Chohan",
-      "wkts": 1.0,
-      "p2": 0.29,
+      "plays": 0.81,
+      "wkts": 1.1,
+      "p2": 0.33,
       "runs4": 33,
       "kind": "spin",
-      "top": 0.16
+      "top": 0.18
      },
      {
       "name": "JD Davies",
-      "wkts": 0.9,
-      "p2": 0.25,
+      "plays": 0.93,
+      "wkts": 1.0,
+      "p2": 0.26,
       "runs4": 31,
       "kind": "left-arm orthodox",
-      "top": 0.09
+      "top": 0.15
      }
     ]
    }
   ],
-  "made": "2026-12-29 06:15 UTC"
+  "made": "2026-12-29 06:27 UTC"
  },
  "1545517": {
   "id": "1545517",
@@ -900,137 +942,169 @@
   "score1": "",
   "score2": "",
   "ground_used": "Brisbane Cricket Ground",
-  "win1": 0.495,
+  "win1": 0.481,
   "teams": [
    {
     "name": "Brisbane Heat",
-    "lineup_from": "2026-12-21",
+    "lineup_from": "2026-12-28",
     "total": [
-     143,
-     183,
-     224
+     141,
+     180,
+     219
     ],
     "batting": [
      {
-      "name": "UT Khawaja",
-      "runs": 29,
-      "p30": 0.37,
-      "p50": 0.19,
-      "top": 0.21,
-      "new": false
-     },
-     {
-      "name": "TB Robinson",
-      "runs": 26,
-      "p30": 0.34,
-      "p50": 0.15,
-      "top": 0.22,
-      "new": false
-     },
-     {
-      "name": "M Labuschagne",
-      "runs": 27,
-      "p30": 0.36,
-      "p50": 0.16,
+      "name": "JD Wildermuth",
+      "plays": 0.8,
+      "runs": 20,
+      "p30": 0.24,
+      "p50": 0.1,
       "top": 0.18,
       "new": false
      },
      {
+      "name": "M Labuschagne",
+      "plays": 0.88,
+      "runs": 27,
+      "p30": 0.36,
+      "p50": 0.17,
+      "top": 0.23,
+      "new": false
+     },
+     {
       "name": "NA McSweeney",
+      "plays": 0.89,
       "runs": 26,
       "p30": 0.36,
       "p50": 0.15,
-      "top": 0.15,
+      "top": 0.19,
       "new": false
      },
      {
       "name": "HD Weibgen",
+      "plays": 0.87,
       "runs": 21,
       "p30": 0.25,
       "p50": 0.1,
-      "top": 0.09,
+      "top": 0.13,
       "new": false
      },
      {
       "name": "BJ Jacobs",
+      "plays": 0.86,
       "runs": 23,
       "p30": 0.29,
       "p50": 0.08,
-      "top": 0.08,
+      "top": 0.13,
       "new": false
      },
      {
       "name": "M Bryant",
+      "plays": 0.93,
       "runs": 21,
       "p30": 0.25,
       "p50": 0.08,
-      "top": 0.04,
+      "top": 0.07,
       "new": false
      },
      {
       "name": "JJ Peirson",
+      "plays": 0.93,
       "runs": 17,
-      "p30": 0.19,
+      "p30": 0.2,
       "p50": 0.05,
+      "top": 0.03,
+      "new": false
+     },
+     {
+      "name": "TK Curran",
+      "plays": 0.74,
+      "runs": 15,
+      "p30": 0.16,
+      "p50": 0.04,
       "top": 0.02,
+      "new": false
+     },
+     {
+      "name": "XC Bartlett",
+      "plays": 0.75,
+      "runs": 8,
+      "p30": 0.03,
+      "p50": 0.0,
+      "top": 0.01,
       "new": false
      }
     ],
     "bowling": [
      {
       "name": "SH Johnson",
+      "plays": 0.86,
       "wkts": 1.3,
       "p2": 0.37,
-      "runs4": 37,
+      "runs4": 36,
       "kind": "left-arm pace",
       "top": 0.19
      },
      {
-      "name": "GS Sandhu",
-      "wkts": 1.3,
+      "name": "XC Bartlett",
+      "plays": 0.75,
+      "wkts": 1.2,
       "p2": 0.38,
       "runs4": 38,
       "kind": "right-arm pace",
-      "top": 0.2
+      "top": 0.19
      },
      {
       "name": "CA Vidler",
-      "wkts": 1.2,
-      "p2": 0.35,
+      "plays": 0.72,
+      "wkts": 1.1,
+      "p2": 0.33,
       "runs4": 40,
+      "kind": "right-arm pace",
+      "top": 0.15
+     },
+     {
+      "name": "TK Curran",
+      "plays": 0.74,
+      "wkts": 1.1,
+      "p2": 0.33,
+      "runs4": 39,
       "kind": "right-arm pace",
       "top": 0.2
      },
      {
-      "name": "Thomas Balkin",
-      "wkts": 1.2,
-      "p2": 0.34,
-      "runs4": 38,
+      "name": "JD Wildermuth",
+      "plays": 0.8,
+      "wkts": 1.1,
+      "p2": 0.3,
+      "runs4": 39,
       "kind": "right-arm pace",
-      "top": 0.22
+      "top": 0.17
      },
      {
       "name": "M Labuschagne",
-      "wkts": 0.9,
-      "p2": 0.25,
-      "runs4": 38,
+      "plays": 0.88,
+      "wkts": 0.8,
+      "p2": 0.23,
+      "runs4": 39,
       "kind": "right-arm pace",
-      "top": 0.15
+      "top": 0.08
      }
     ]
    },
    {
     "name": "Hobart Hurricanes",
-    "lineup_from": "2026-12-20",
+    "lineup_from": "2026-12-24",
     "total": [
-     136,
-     186,
-     230
+     135,
+     184,
+     226
     ],
     "batting": [
      {
       "name": "SD Hope",
-      "runs": 30,
+      "plays": 0.76,
+      "runs": 31,
       "p30": 0.38,
       "p50": 0.19,
       "top": 0.22,
@@ -1038,14 +1112,16 @@
      },
      {
       "name": "BJ Webster",
+      "plays": 0.82,
       "runs": 27,
-      "p30": 0.38,
+      "p30": 0.37,
       "p50": 0.17,
       "top": 0.22,
       "new": false
      },
      {
       "name": "BR McDermott",
+      "plays": 0.91,
       "runs": 25,
       "p30": 0.34,
       "p50": 0.15,
@@ -1053,15 +1129,8 @@
       "new": false
      },
      {
-      "name": "TH David",
-      "runs": 23,
-      "p30": 0.3,
-      "p50": 0.11,
-      "top": 0.18,
-      "new": false
-     },
-     {
       "name": "Nikhil Chaudhary",
+      "plays": 0.91,
       "runs": 22,
       "p30": 0.31,
       "p50": 0.1,
@@ -1069,7 +1138,17 @@
       "new": false
      },
      {
+      "name": "TH David",
+      "plays": 0.77,
+      "runs": 23,
+      "p30": 0.3,
+      "p50": 0.11,
+      "top": 0.18,
+      "new": false
+     },
+     {
       "name": "NR Hobson",
+      "plays": 0.76,
       "runs": 15,
       "p30": 0.14,
       "p50": 0.04,
@@ -1078,6 +1157,7 @@
      },
      {
       "name": "W Prestwidge",
+      "plays": 0.66,
       "runs": 13,
       "p30": 0.12,
       "p50": 0.03,
@@ -1086,6 +1166,7 @@
      },
      {
       "name": "Rishad Hossain",
+      "plays": 0.91,
       "runs": 8,
       "p30": 0.05,
       "p50": 0.01,
@@ -1096,22 +1177,25 @@
     "bowling": [
      {
       "name": "B Stanlake",
+      "plays": 0.8,
       "wkts": 1.2,
       "p2": 0.37,
-      "runs4": 37,
+      "runs4": 36,
       "kind": "right-arm pace",
-      "top": 0.2
+      "top": 0.19
      },
      {
       "name": "A Zampa",
+      "plays": 0.76,
       "wkts": 1.1,
-      "p2": 0.29,
+      "p2": 0.28,
       "runs4": 31,
       "kind": "leg spin",
-      "top": 0.2
+      "top": 0.21
      },
      {
       "name": "M Bean",
+      "plays": 0.63,
       "wkts": 1.1,
       "p2": 0.31,
       "runs4": 37,
@@ -1120,14 +1204,16 @@
      },
      {
       "name": "Rishad Hossain",
+      "plays": 0.91,
       "wkts": 1.0,
-      "p2": 0.26,
-      "runs4": 34,
+      "p2": 0.25,
+      "runs4": 33,
       "kind": "leg spin",
       "top": 0.2
      },
      {
       "name": "W Prestwidge",
+      "plays": 0.66,
       "wkts": 0.9,
       "p2": 0.25,
       "runs4": 39,
@@ -1136,14 +1222,16 @@
      },
      {
       "name": "Nikhil Chaudhary",
+      "plays": 0.91,
       "wkts": 0.7,
       "p2": 0.15,
-      "runs4": 32,
+      "runs4": 31,
       "kind": "leg spin",
-      "top": 0.04
+      "top": 0.05
      },
      {
       "name": "BJ Webster",
+      "plays": 0.82,
       "wkts": 0.7,
       "p2": 0.15,
       "runs4": 33,
@@ -1153,7 +1241,7 @@
     ]
    }
   ],
-  "made": "2026-12-29 06:15 UTC"
+  "made": "2026-12-29 06:27 UTC"
  },
  "1545518": {
   "id": "1545518",
@@ -1169,160 +1257,159 @@
   "score1": "",
   "score2": "",
   "ground_used": "Sydney Showground Stadium",
-  "win1": 0.461,
+  "win1": 0.448,
   "teams": [
    {
     "name": "Sydney Thunder",
-    "lineup_from": "2026-12-19",
+    "lineup_from": "2026-12-27",
     "total": [
-     132,
-     173,
-     211
+     130,
+     172,
+     212
     ],
     "batting": [
      {
       "name": "DA Warner",
+      "plays": 0.86,
       "runs": 35,
       "p30": 0.46,
       "p50": 0.31,
-      "top": 0.29,
-      "new": false
-     },
-     {
-      "name": "S Konstas",
-      "runs": 22,
-      "p30": 0.29,
-      "p50": 0.13,
-      "top": 0.15,
+      "top": 0.28,
       "new": false
      },
      {
       "name": "M Gilkes",
+      "plays": 0.92,
       "runs": 22,
       "p30": 0.3,
       "p50": 0.13,
-      "top": 0.15,
+      "top": 0.18,
       "new": false
      },
      {
       "name": "CT Bancroft",
+      "plays": 0.83,
       "runs": 24,
       "p30": 0.33,
+      "p50": 0.14,
+      "top": 0.18,
+      "new": false
+     },
+     {
+      "name": "SW Billings",
+      "plays": 0.92,
+      "runs": 23,
+      "p30": 0.31,
       "p50": 0.14,
       "top": 0.16,
       "new": false
      },
      {
-      "name": "SW Billings",
-      "runs": 23,
-      "p30": 0.31,
-      "p50": 0.14,
-      "top": 0.12,
-      "new": false
-     },
-     {
-      "name": "JJ Bazley",
-      "runs": 13,
-      "p30": 0.1,
-      "p50": 0.03,
-      "top": 0.05,
-      "new": false
-     },
-     {
       "name": "DR Sams",
+      "plays": 0.92,
       "runs": 14,
       "p30": 0.12,
       "p50": 0.03,
-      "top": 0.04,
+      "top": 0.09,
       "new": false
      },
      {
       "name": "CJ Green",
+      "plays": 0.92,
       "runs": 13,
       "p30": 0.11,
       "p50": 0.03,
-      "top": 0.03,
+      "top": 0.06,
       "new": false
      },
      {
       "name": "TD Andrews",
+      "plays": 0.68,
       "runs": 7,
       "p30": 0.03,
       "p50": 0.0,
-      "top": 0.01,
+      "top": 0.03,
       "new": false
      }
     ],
     "bowling": [
      {
       "name": "TA Boult",
+      "plays": 0.8,
       "wkts": 1.3,
       "p2": 0.41,
       "runs4": 36,
       "kind": "left-arm pace",
-      "top": 0.2
+      "top": 0.21
      },
      {
       "name": "LH Ferguson",
-      "wkts": 1.2,
-      "p2": 0.38,
+      "plays": 0.8,
+      "wkts": 1.3,
+      "p2": 0.39,
       "runs4": 37,
       "kind": "right-arm pace",
-      "top": 0.2
+      "top": 0.21
      },
      {
       "name": "DR Sams",
+      "plays": 0.92,
       "wkts": 1.1,
-      "p2": 0.34,
+      "p2": 0.35,
       "runs4": 38,
       "kind": "left-arm pace",
-      "top": 0.2
+      "top": 0.21
      },
      {
       "name": "CJ Green",
-      "wkts": 0.9,
-      "p2": 0.22,
-      "runs4": 33,
-      "kind": "off spin",
-      "top": 0.16
-     },
-     {
-      "name": "JJ Bazley",
+      "plays": 0.92,
       "wkts": 0.9,
       "p2": 0.23,
-      "runs4": 39,
-      "kind": "right-arm pace",
-      "top": 0.1
+      "runs4": 33,
+      "kind": "off spin",
+      "top": 0.17
      },
      {
       "name": "TD Andrews",
+      "plays": 0.68,
       "wkts": 0.9,
       "p2": 0.21,
       "runs4": 34,
       "kind": "left-arm orthodox",
-      "top": 0.11
+      "top": 0.13
+     },
+     {
+      "name": "AP O'Connor",
+      "plays": 0.59,
+      "wkts": 0.8,
+      "p2": 0.19,
+      "runs4": 40,
+      "kind": "",
+      "top": 0.05
      }
     ]
    },
    {
     "name": "Perth Scorchers",
-    "lineup_from": "2026-12-20",
+    "lineup_from": "2026-12-26",
     "total": [
      134,
-     177,
-     223
+     178,
+     224
     ],
     "batting": [
      {
       "name": "MR Marsh",
+      "plays": 0.92,
       "runs": 33,
       "p30": 0.42,
       "p50": 0.24,
-      "top": 0.27,
+      "top": 0.26,
       "new": false
      },
      {
       "name": "AHT Donald",
+      "plays": 0.78,
       "runs": 27,
       "p30": 0.3,
       "p50": 0.13,
@@ -1331,80 +1418,81 @@
      },
      {
       "name": "C Connolly",
+      "plays": 0.92,
       "runs": 24,
       "p30": 0.34,
       "p50": 0.14,
-      "top": 0.17,
+      "top": 0.18,
       "new": false
      },
      {
       "name": "Z Crawley",
+      "plays": 0.78,
       "runs": 25,
-      "p30": 0.33,
+      "p30": 0.32,
       "p50": 0.14,
-      "top": 0.14,
+      "top": 0.13,
       "new": false
      },
      {
       "name": "AM Hardie",
+      "plays": 0.92,
       "runs": 22,
       "p30": 0.29,
       "p50": 0.12,
-      "top": 0.12,
+      "top": 0.11,
       "new": false
      },
      {
       "name": "AJ Turner",
-      "runs": 22,
+      "plays": 0.92,
+      "runs": 21,
       "p30": 0.27,
       "p50": 0.09,
-      "top": 0.08,
+      "top": 0.09,
       "new": false
      },
      {
-      "name": "JL Curtis",
-      "runs": 11,
-      "p30": 0.11,
-      "p50": 0.02,
-      "top": 0.02,
-      "new": true
-     },
-     {
       "name": "W Malajczuk",
+      "plays": 0.78,
       "runs": 15,
-      "p30": 0.13,
+      "p30": 0.14,
       "p50": 0.02,
-      "top": 0.02,
+      "top": 0.03,
       "new": true
      },
      {
       "name": "AC Agar",
+      "plays": 0.78,
       "runs": 10,
       "p30": 0.08,
       "p50": 0.01,
-      "top": 0.01,
+      "top": 0.02,
       "new": false
      }
     ],
     "bowling": [
      {
       "name": "JA Richardson",
+      "plays": 0.86,
       "wkts": 1.3,
-      "p2": 0.4,
+      "p2": 0.39,
       "runs4": 34,
       "kind": "right-arm pace",
-      "top": 0.22
+      "top": 0.21
      },
      {
       "name": "LR Morris",
+      "plays": 0.78,
       "wkts": 1.3,
-      "p2": 0.38,
+      "p2": 0.39,
       "runs4": 35,
       "kind": "right-arm pace",
       "top": 0.21
      },
      {
       "name": "M Beardman",
+      "plays": 0.78,
       "wkts": 1.2,
       "p2": 0.34,
       "runs4": 35,
@@ -1413,32 +1501,35 @@
      },
      {
       "name": "AC Agar",
+      "plays": 0.78,
       "wkts": 1.0,
       "p2": 0.26,
-      "runs4": 31,
+      "runs4": 32,
       "kind": "left-arm orthodox",
-      "top": 0.14
+      "top": 0.15
      },
      {
       "name": "AM Hardie",
+      "plays": 0.92,
       "wkts": 0.9,
       "p2": 0.24,
       "runs4": 35,
       "kind": "right-arm pace",
-      "top": 0.1
+      "top": 0.12
      },
      {
       "name": "C Connolly",
+      "plays": 0.92,
       "wkts": 0.7,
-      "p2": 0.18,
-      "runs4": 31,
+      "p2": 0.17,
+      "runs4": 32,
       "kind": "left-arm orthodox",
       "top": 0.04
      }
     ]
    }
   ],
-  "made": "2026-12-29 06:15 UTC"
+  "made": "2026-12-29 06:27 UTC"
  },
  "1545519": {
   "id": "1545519",
@@ -1454,19 +1545,20 @@
   "score1": "",
   "score2": "",
   "ground_used": "Manuka Oval",
-  "win1": 0.582,
+  "win1": 0.58,
   "teams": [
    {
     "name": "Sydney Sixers",
-    "lineup_from": "2026-12-19",
+    "lineup_from": "2026-12-26",
     "total": [
      134,
-     180,
+     179,
      226
     ],
     "batting": [
      {
       "name": "TL Seifert",
+      "plays": 0.76,
       "runs": 29,
       "p30": 0.36,
       "p50": 0.19,
@@ -1475,22 +1567,25 @@
      },
      {
       "name": "JR Philippe",
+      "plays": 0.91,
       "runs": 26,
       "p30": 0.35,
       "p50": 0.17,
-      "top": 0.21,
+      "top": 0.22,
       "new": false
      },
      {
       "name": "O Davies",
+      "plays": 0.76,
       "runs": 21,
       "p30": 0.27,
       "p50": 0.11,
-      "top": 0.15,
+      "top": 0.14,
       "new": false
      },
      {
       "name": "JC Silk",
+      "plays": 0.76,
       "runs": 19,
       "p30": 0.23,
       "p50": 0.08,
@@ -1499,22 +1594,25 @@
      },
      {
       "name": "L Shaw",
+      "plays": 0.84,
       "runs": 18,
       "p30": 0.2,
       "p50": 0.06,
-      "top": 0.1,
+      "top": 0.09,
       "new": false
      },
      {
       "name": "J Edwards",
+      "plays": 0.91,
       "runs": 15,
       "p30": 0.15,
       "p50": 0.04,
-      "top": 0.07,
+      "top": 0.06,
       "new": false
      },
      {
       "name": "JD Davies",
+      "plays": 0.91,
       "runs": 13,
       "p30": 0.12,
       "p50": 0.03,
@@ -1522,15 +1620,8 @@
       "new": false
      },
      {
-      "name": "H Kerr",
-      "runs": 9,
-      "p30": 0.06,
-      "p50": 0.01,
-      "top": 0.02,
-      "new": false
-     },
-     {
       "name": "BJ Dwarshuis",
+      "plays": 0.88,
       "runs": 9,
       "p30": 0.05,
       "p50": 0.01,
@@ -1541,73 +1632,72 @@
     "bowling": [
      {
       "name": "BJ Dwarshuis",
+      "plays": 0.88,
       "wkts": 1.3,
       "p2": 0.4,
       "runs4": 34,
       "kind": "left-arm pace",
-      "top": 0.2
+      "top": 0.19
      },
      {
       "name": "SA Abbott",
-      "wkts": 1.2,
-      "p2": 0.38,
+      "plays": 0.88,
+      "wkts": 1.3,
+      "p2": 0.39,
       "runs4": 35,
       "kind": "right-arm pace",
       "top": 0.21
      },
      {
-      "name": "H Kerr",
-      "wkts": 1.1,
-      "p2": 0.33,
-      "runs4": 36,
-      "kind": "left-arm pace",
-      "top": 0.18
-     },
-     {
       "name": "J Edwards",
-      "wkts": 1.0,
-      "p2": 0.26,
-      "runs4": 35,
+      "plays": 0.91,
+      "wkts": 1.1,
+      "p2": 0.3,
+      "runs4": 36,
       "kind": "right-arm pace",
-      "top": 0.13
+      "top": 0.2
      },
      {
       "name": "JA Chohan",
-      "wkts": 1.0,
-      "p2": 0.24,
-      "runs4": 33,
+      "plays": 0.77,
+      "wkts": 1.1,
+      "p2": 0.26,
+      "runs4": 32,
       "kind": "spin",
-      "top": 0.16
+      "top": 0.19
      },
      {
       "name": "JD Davies",
+      "plays": 0.91,
       "wkts": 0.9,
-      "p2": 0.22,
+      "p2": 0.23,
       "runs4": 32,
       "kind": "left-arm orthodox",
-      "top": 0.09
+      "top": 0.16
      }
     ]
    },
    {
     "name": "Adelaide Strikers",
-    "lineup_from": "2026-12-18",
+    "lineup_from": "2026-12-28",
     "total": [
-     126,
-     171,
-     213
+     125,
+     170,
+     212
     ],
     "batting": [
      {
       "name": "MW Short",
+      "plays": 0.92,
       "runs": 26,
       "p30": 0.36,
       "p50": 0.17,
-      "top": 0.23,
+      "top": 0.24,
       "new": false
      },
      {
       "name": "JJS Sangha",
+      "plays": 0.87,
       "runs": 21,
       "p30": 0.3,
       "p50": 0.11,
@@ -1615,7 +1705,17 @@
       "new": false
      },
      {
+      "name": "BA Stokes",
+      "plays": 0.8,
+      "runs": 22,
+      "p30": 0.28,
+      "p50": 0.11,
+      "top": 0.13,
+      "new": false
+     },
+     {
       "name": "MW Harvey",
+      "plays": 0.83,
       "runs": 20,
       "p30": 0.25,
       "p50": 0.09,
@@ -1623,23 +1723,17 @@
       "new": false
      },
      {
-      "name": "BA Stokes",
+      "name": "L Scott",
+      "plays": 0.92,
       "runs": 22,
       "p30": 0.28,
-      "p50": 0.11,
-      "top": 0.14,
-      "new": false
-     },
-     {
-      "name": "L Scott",
-      "runs": 22,
-      "p30": 0.29,
       "p50": 0.1,
       "top": 0.12,
       "new": false
      },
      {
       "name": "MS Chapman",
+      "plays": 0.8,
       "runs": 21,
       "p30": 0.28,
       "p50": 0.09,
@@ -1648,6 +1742,7 @@
      },
      {
       "name": "J Wadia",
+      "plays": 0.83,
       "runs": 13,
       "p30": 0.11,
       "p50": 0.03,
@@ -1656,6 +1751,7 @@
      },
      {
       "name": "L Bangs",
+      "plays": 0.8,
       "runs": 11,
       "p30": 0.09,
       "p50": 0.01,
@@ -1664,6 +1760,7 @@
      },
      {
       "name": "HJ Nielsen",
+      "plays": 0.79,
       "runs": 11,
       "p30": 0.1,
       "p50": 0.01,
@@ -1674,6 +1771,7 @@
     "bowling": [
      {
       "name": "Haris Rauf",
+      "plays": 0.8,
       "wkts": 1.3,
       "p2": 0.43,
       "runs4": 36,
@@ -1681,65 +1779,63 @@
       "top": 0.24
      },
      {
-      "name": "HTRY Thornton",
-      "wkts": 1.1,
-      "p2": 0.33,
-      "runs4": 37,
-      "kind": "right-arm pace",
-      "top": 0.18
-     },
-     {
       "name": "L Pope",
-      "wkts": 1.0,
-      "p2": 0.25,
+      "plays": 0.92,
+      "wkts": 1.1,
+      "p2": 0.28,
       "runs4": 33,
       "kind": "leg spin",
-      "top": 0.19
+      "top": 0.2
      },
      {
       "name": "BA Stokes",
-      "wkts": 0.9,
-      "p2": 0.23,
-      "runs4": 35,
+      "plays": 0.8,
+      "wkts": 1.0,
+      "p2": 0.25,
+      "runs4": 36,
       "kind": "right-arm pace",
-      "top": 0.11
+      "top": 0.16
      },
      {
       "name": "L Bangs",
+      "plays": 0.8,
       "wkts": 0.9,
       "p2": 0.22,
       "runs4": 39,
       "kind": "pace",
-      "top": 0.11
+      "top": 0.14
      },
      {
       "name": "L Scott",
-      "wkts": 0.8,
-      "p2": 0.21,
+      "plays": 0.92,
+      "wkts": 0.9,
+      "p2": 0.23,
       "runs4": 37,
       "kind": "right-arm pace",
-      "top": 0.06
+      "top": 0.09
      },
      {
       "name": "J Wadia",
-      "wkts": 0.8,
-      "p2": 0.19,
+      "plays": 0.83,
+      "wkts": 0.9,
+      "p2": 0.2,
       "runs4": 31,
       "kind": "left-arm orthodox",
-      "top": 0.06
+      "top": 0.09
      },
      {
       "name": "MW Short",
+      "plays": 0.92,
       "wkts": 0.7,
-      "p2": 0.15,
+      "p2": 0.16,
       "runs4": 33,
       "kind": "off spin",
-      "top": 0.04
+      "top": 0.07
      }
     ]
    }
   ],
-  "made": "2026-12-29 06:15 UTC"
+  "made": "2026-12-29 06:27 UTC"
  },
  "1545520": {
   "id": "1545520",
@@ -1755,43 +1851,47 @@
   "score1": "",
   "score2": "",
   "ground_used": "Melbourne Cricket Ground",
-  "win1": 0.545,
+  "win1": 0.53,
   "teams": [
    {
     "name": "Melbourne Stars",
-    "lineup_from": "2026-12-21",
+    "lineup_from": "2026-12-26",
     "total": [
-     136,
-     175,
-     212
+     131,
+     169,
+     206
     ],
     "batting": [
      {
-      "name": "PI Walter",
+      "name": "TF Rogers",
+      "plays": 0.69,
+      "runs": 22,
+      "p30": 0.29,
+      "p50": 0.11,
+      "top": 0.18,
+      "new": false
+     },
+     {
+      "name": "SB Harper",
+      "plays": 0.91,
       "runs": 24,
-      "p30": 0.32,
+      "p30": 0.31,
       "p50": 0.14,
       "top": 0.21,
       "new": false
      },
      {
-      "name": "SB Harper",
-      "runs": 25,
-      "p30": 0.32,
-      "p50": 0.15,
-      "top": 0.2,
-      "new": false
-     },
-     {
       "name": "M Wright",
-      "runs": 23,
-      "p30": 0.3,
-      "p50": 0.12,
-      "top": 0.17,
+      "plays": 0.76,
+      "runs": 22,
+      "p30": 0.28,
+      "p50": 0.11,
+      "top": 0.18,
       "new": false
      },
      {
       "name": "BD Macdonald",
+      "plays": 0.77,
       "runs": 17,
       "p30": 0.17,
       "p50": 0.05,
@@ -1800,15 +1900,17 @@
      },
      {
       "name": "HWR Cartwright",
+      "plays": 0.91,
       "runs": 21,
-      "p30": 0.26,
+      "p30": 0.25,
       "p50": 0.08,
-      "top": 0.14,
+      "top": 0.15,
       "new": false
      },
      {
       "name": "GJ Maxwell",
-      "runs": 22,
+      "plays": 0.91,
+      "runs": 21,
       "p30": 0.26,
       "p50": 0.08,
       "top": 0.09,
@@ -1816,14 +1918,16 @@
      },
      {
       "name": "M Spoors",
+      "plays": 0.76,
       "runs": 16,
-      "p30": 0.18,
+      "p30": 0.17,
       "p50": 0.05,
       "top": 0.03,
       "new": false
      },
      {
       "name": "J Overton",
+      "plays": 0.76,
       "runs": 10,
       "p30": 0.07,
       "p50": 0.01,
@@ -1832,6 +1936,7 @@
      },
      {
       "name": "C Overton",
+      "plays": 0.76,
       "runs": 9,
       "p30": 0.05,
       "p50": 0.01,
@@ -1842,205 +1947,210 @@
     "bowling": [
      {
       "name": "PM Siddle",
+      "plays": 0.91,
       "wkts": 1.4,
-      "p2": 0.42,
-      "runs4": 34,
-      "kind": "right-arm pace",
-      "top": 0.23
-     },
-     {
-      "name": "C Overton",
-      "wkts": 1.3,
       "p2": 0.41,
       "runs4": 34,
       "kind": "right-arm pace",
-      "top": 0.18
+      "top": 0.22
      },
      {
-      "name": "J Overton",
-      "wkts": 1.1,
-      "p2": 0.3,
-      "runs4": 36,
+      "name": "C Overton",
+      "plays": 0.76,
+      "wkts": 1.4,
+      "p2": 0.4,
+      "runs4": 34,
+      "kind": "right-arm pace",
+      "top": 0.19
+     },
+     {
+      "name": "LC Hatcher",
+      "plays": 0.55,
+      "wkts": 1.3,
+      "p2": 0.36,
+      "runs4": 35,
       "kind": "right-arm pace",
       "top": 0.21
      },
      {
-      "name": "T Murphy",
-      "wkts": 0.9,
-      "p2": 0.22,
-      "runs4": 33,
-      "kind": "off spin",
-      "top": 0.12
-     },
-     {
-      "name": "PI Walter",
-      "wkts": 0.8,
-      "p2": 0.22,
-      "runs4": 37,
-      "kind": "left-arm pace",
-      "top": 0.15
+      "name": "J Overton",
+      "plays": 0.76,
+      "wkts": 1.2,
+      "p2": 0.33,
+      "runs4": 35,
+      "kind": "right-arm pace",
+      "top": 0.22
      },
      {
       "name": "GJ Maxwell",
+      "plays": 0.91,
       "wkts": 0.7,
       "p2": 0.18,
       "runs4": 33,
       "kind": "off spin",
-      "top": 0.06
+      "top": 0.07
      }
     ]
    },
    {
     "name": "Melbourne Renegades",
-    "lineup_from": "2026-12-12",
+    "lineup_from": "2026-12-27",
     "total": [
-     127,
-     171,
-     214
+     121,
+     167,
+     212
     ],
     "batting": [
      {
       "name": "J Brown",
-      "runs": 26,
+      "plays": 0.91,
+      "runs": 25,
       "p30": 0.33,
-      "p50": 0.15,
-      "top": 0.18,
-      "new": false
-     },
-     {
-      "name": "CA Lynn",
-      "runs": 30,
-      "p30": 0.39,
-      "p50": 0.21,
-      "top": 0.25,
+      "p50": 0.16,
+      "top": 0.2,
       "new": false
      },
      {
       "name": "J Fraser-McGurk",
+      "plays": 0.91,
       "runs": 21,
       "p30": 0.28,
       "p50": 0.1,
-      "top": 0.14,
-      "new": false
-     },
-     {
-      "name": "JM Bairstow",
-      "runs": 27,
-      "p30": 0.35,
-      "p50": 0.16,
       "top": 0.17,
       "new": false
      },
      {
+      "name": "JM Bairstow",
+      "plays": 0.74,
+      "runs": 27,
+      "p30": 0.36,
+      "p50": 0.15,
+      "top": 0.22,
+      "new": false
+     },
+     {
       "name": "MG Bracewell",
+      "plays": 0.74,
       "runs": 17,
       "p30": 0.17,
       "p50": 0.05,
-      "top": 0.13,
+      "top": 0.18,
       "new": false
      },
      {
       "name": "HT Dixon",
+      "plays": 0.73,
       "runs": 12,
       "p30": 0.1,
       "p50": 0.03,
-      "top": 0.04,
+      "top": 0.07,
       "new": false
      },
      {
       "name": "W Sutherland",
+      "plays": 0.91,
       "runs": 15,
       "p30": 0.14,
       "p50": 0.04,
-      "top": 0.05,
+      "top": 0.08,
       "new": false
      },
      {
       "name": "BAD Manenti",
+      "plays": 0.74,
       "runs": 12,
       "p30": 0.09,
       "p50": 0.02,
-      "top": 0.03,
+      "top": 0.05,
       "new": false
      },
      {
       "name": "TS Rogers",
+      "plays": 0.74,
       "runs": 9,
       "p30": 0.06,
       "p50": 0.01,
-      "top": 0.01,
+      "top": 0.03,
       "new": false
      },
      {
       "name": "M Hennig",
-      "runs": 8,
+      "plays": 0.74,
+      "runs": 7,
       "p30": 0.05,
       "p50": 0.01,
-      "top": 0.0,
+      "top": 0.01,
       "new": true
      }
     ],
     "bowling": [
      {
-      "name": "TS Rogers",
-      "wkts": 1.2,
+      "name": "Mustafizur Rahman",
+      "plays": 0.61,
+      "wkts": 1.3,
       "p2": 0.38,
-      "runs4": 35,
-      "kind": "right-arm pace",
+      "runs4": 32,
+      "kind": "left-arm pace",
       "top": 0.23
      },
      {
-      "name": "B Doggett",
-      "wkts": 1.1,
-      "p2": 0.31,
+      "name": "TS Rogers",
+      "plays": 0.74,
+      "wkts": 1.2,
+      "p2": 0.37,
       "runs4": 35,
       "kind": "right-arm pace",
-      "top": 0.18
+      "top": 0.22
      },
      {
       "name": "W Sutherland",
+      "plays": 0.91,
       "wkts": 1.0,
-      "p2": 0.27,
-      "runs4": 35,
+      "p2": 0.26,
+      "runs4": 36,
       "kind": "right-arm pace",
-      "top": 0.17
+      "top": 0.15
      },
      {
       "name": "C Stow",
+      "plays": 0.77,
       "wkts": 0.9,
       "p2": 0.22,
       "runs4": 31,
       "kind": "spin",
-      "top": 0.15
+      "top": 0.14
      },
      {
       "name": "M Hennig",
+      "plays": 0.74,
       "wkts": 0.9,
       "p2": 0.2,
       "runs4": 36,
       "kind": "",
-      "top": 0.07
+      "top": 0.06
      },
      {
       "name": "BAD Manenti",
+      "plays": 0.74,
       "wkts": 0.8,
       "p2": 0.18,
       "runs4": 31,
       "kind": "off spin",
-      "top": 0.09
+      "top": 0.1
      },
      {
       "name": "MG Bracewell",
+      "plays": 0.74,
       "wkts": 0.8,
-      "p2": 0.18,
-      "runs4": 34,
+      "p2": 0.19,
+      "runs4": 33,
       "kind": "off spin",
-      "top": 0.09
+      "top": 0.1
      }
     ]
    }
   ],
-  "made": "2026-12-29 06:15 UTC"
+  "made": "2026-12-29 06:27 UTC"
  },
  "1545521": {
   "id": "1545521",
@@ -2056,52 +2166,57 @@
   "score1": "",
   "score2": "",
   "ground_used": "Perth Stadium",
-  "win1": 0.676,
+  "win1": 0.7,
   "teams": [
    {
     "name": "Perth Scorchers",
-    "lineup_from": "2026-12-20",
+    "lineup_from": "2026-12-26",
     "total": [
-     137,
+     139,
      183,
-     228
+     226
     ],
     "batting": [
      {
       "name": "MR Marsh",
+      "plays": 0.91,
       "runs": 33,
       "p30": 0.43,
       "p50": 0.24,
-      "top": 0.25,
+      "top": 0.26,
       "new": false
      },
      {
       "name": "AHT Donald",
-      "runs": 26,
+      "plays": 0.75,
+      "runs": 27,
       "p30": 0.31,
       "p50": 0.12,
-      "top": 0.18,
+      "top": 0.17,
       "new": false
      },
      {
       "name": "C Connolly",
-      "runs": 23,
+      "plays": 0.91,
+      "runs": 24,
       "p30": 0.34,
       "p50": 0.14,
-      "top": 0.19,
+      "top": 0.18,
       "new": false
      },
      {
       "name": "Z Crawley",
-      "runs": 24,
+      "plays": 0.75,
+      "runs": 25,
       "p30": 0.32,
-      "p50": 0.15,
-      "top": 0.13,
+      "p50": 0.14,
+      "top": 0.14,
       "new": false
      },
      {
       "name": "AM Hardie",
-      "runs": 21,
+      "plays": 0.91,
+      "runs": 22,
       "p30": 0.28,
       "p50": 0.11,
       "top": 0.12,
@@ -2109,6 +2224,7 @@
      },
      {
       "name": "AJ Turner",
+      "plays": 0.91,
       "runs": 21,
       "p30": 0.26,
       "p50": 0.09,
@@ -2116,16 +2232,9 @@
       "new": false
      },
      {
-      "name": "JL Curtis",
-      "runs": 11,
-      "p30": 0.11,
-      "p50": 0.02,
-      "top": 0.02,
-      "new": true
-     },
-     {
       "name": "W Malajczuk",
-      "runs": 14,
+      "plays": 0.75,
+      "runs": 15,
       "p30": 0.13,
       "p50": 0.02,
       "top": 0.02,
@@ -2133,191 +2242,221 @@
      },
      {
       "name": "AC Agar",
-      "runs": 9,
+      "plays": 0.76,
+      "runs": 10,
       "p30": 0.07,
       "p50": 0.01,
-      "top": 0.01,
-      "new": false
-     },
-     {
-      "name": "JA Richardson",
-      "runs": 8,
-      "p30": 0.04,
-      "p50": 0.01,
-      "top": 0.0,
+      "top": 0.02,
       "new": false
      }
     ],
     "bowling": [
      {
       "name": "JA Richardson",
-      "wkts": 1.3,
+      "plays": 0.83,
+      "wkts": 1.4,
       "p2": 0.41,
-      "runs4": 33,
+      "runs4": 32,
       "kind": "right-arm pace",
-      "top": 0.23
+      "top": 0.22
      },
      {
       "name": "LR Morris",
-      "wkts": 1.3,
-      "p2": 0.39,
+      "plays": 0.75,
+      "wkts": 1.4,
+      "p2": 0.41,
       "runs4": 33,
       "kind": "right-arm pace",
       "top": 0.2
      },
      {
       "name": "M Beardman",
-      "wkts": 1.2,
+      "plays": 0.77,
+      "wkts": 1.3,
       "p2": 0.34,
       "runs4": 33,
       "kind": "right-arm pace",
-      "top": 0.2
+      "top": 0.21
      },
      {
       "name": "AC Agar",
+      "plays": 0.76,
       "wkts": 1.0,
       "p2": 0.23,
-      "runs4": 29,
+      "runs4": 28,
       "kind": "left-arm orthodox",
-      "top": 0.14
+      "top": 0.15
      },
      {
       "name": "AM Hardie",
-      "wkts": 0.9,
+      "plays": 0.91,
+      "wkts": 1.0,
       "p2": 0.24,
-      "runs4": 34,
+      "runs4": 33,
       "kind": "right-arm pace",
-      "top": 0.11
+      "top": 0.12
      },
      {
       "name": "C Connolly",
-      "wkts": 0.7,
+      "plays": 0.91,
+      "wkts": 0.8,
       "p2": 0.17,
-      "runs4": 29,
+      "runs4": 28,
       "kind": "left-arm orthodox",
-      "top": 0.04
+      "top": 0.05
      }
     ]
    },
    {
     "name": "Brisbane Heat",
-    "lineup_from": "2026-12-21",
+    "lineup_from": "2026-12-28",
     "total": [
-     124,
-     163,
-     202
+     122,
+     161,
+     197
     ],
     "batting": [
      {
-      "name": "UT Khawaja",
-      "runs": 25,
-      "p30": 0.34,
-      "p50": 0.16,
-      "top": 0.19,
-      "new": false
-     },
-     {
-      "name": "TB Robinson",
-      "runs": 22,
-      "p30": 0.3,
-      "p50": 0.12,
-      "top": 0.2,
-      "new": false
-     },
-     {
-      "name": "M Labuschagne",
-      "runs": 23,
-      "p30": 0.32,
-      "p50": 0.14,
-      "top": 0.17,
-      "new": false
-     },
-     {
-      "name": "NA McSweeney",
-      "runs": 22,
-      "p30": 0.31,
-      "p50": 0.13,
+      "name": "JD Wildermuth",
+      "plays": 0.73,
+      "runs": 17,
+      "p30": 0.2,
+      "p50": 0.07,
       "top": 0.16,
       "new": false
      },
      {
+      "name": "M Labuschagne",
+      "plays": 0.84,
+      "runs": 23,
+      "p30": 0.32,
+      "p50": 0.14,
+      "top": 0.21,
+      "new": false
+     },
+     {
+      "name": "NA McSweeney",
+      "plays": 0.86,
+      "runs": 22,
+      "p30": 0.32,
+      "p50": 0.13,
+      "top": 0.21,
+      "new": false
+     },
+     {
       "name": "HD Weibgen",
+      "plays": 0.82,
       "runs": 18,
       "p30": 0.22,
       "p50": 0.08,
-      "top": 0.09,
+      "top": 0.13,
       "new": false
      },
      {
       "name": "BJ Jacobs",
+      "plays": 0.8,
       "runs": 19,
-      "p30": 0.23,
+      "p30": 0.24,
       "p50": 0.07,
-      "top": 0.09,
+      "top": 0.13,
       "new": false
      },
      {
       "name": "M Bryant",
+      "plays": 0.91,
       "runs": 18,
       "p30": 0.21,
       "p50": 0.06,
-      "top": 0.05,
+      "top": 0.09,
       "new": false
      },
      {
       "name": "JJ Peirson",
+      "plays": 0.91,
       "runs": 15,
       "p30": 0.16,
       "p50": 0.04,
+      "top": 0.04,
+      "new": false
+     },
+     {
+      "name": "TK Curran",
+      "plays": 0.65,
+      "runs": 13,
+      "p30": 0.11,
+      "p50": 0.03,
       "top": 0.03,
+      "new": false
+     },
+     {
+      "name": "XC Bartlett",
+      "plays": 0.65,
+      "runs": 7,
+      "p30": 0.03,
+      "p50": 0.0,
+      "top": 0.01,
       "new": false
      }
     ],
     "bowling": [
      {
       "name": "SH Johnson",
-      "wkts": 1.3,
-      "p2": 0.36,
-      "runs4": 35,
-      "kind": "left-arm pace",
-      "top": 0.21
-     },
-     {
-      "name": "GS Sandhu",
+      "plays": 0.8,
       "wkts": 1.2,
-      "p2": 0.37,
-      "runs4": 37,
-      "kind": "right-arm pace",
+      "p2": 0.36,
+      "runs4": 36,
+      "kind": "left-arm pace",
       "top": 0.22
      },
      {
-      "name": "Thomas Balkin",
+      "name": "XC Bartlett",
+      "plays": 0.65,
       "wkts": 1.2,
-      "p2": 0.35,
+      "p2": 0.37,
       "runs4": 37,
       "kind": "right-arm pace",
       "top": 0.21
      },
      {
       "name": "CA Vidler",
-      "wkts": 1.2,
-      "p2": 0.34,
+      "plays": 0.65,
+      "wkts": 1.1,
+      "p2": 0.31,
+      "runs4": 38,
+      "kind": "right-arm pace",
+      "top": 0.14
+     },
+     {
+      "name": "TK Curran",
+      "plays": 0.65,
+      "wkts": 1.1,
+      "p2": 0.32,
       "runs4": 38,
       "kind": "right-arm pace",
       "top": 0.19
      },
      {
+      "name": "JD Wildermuth",
+      "plays": 0.73,
+      "wkts": 1.0,
+      "p2": 0.29,
+      "runs4": 38,
+      "kind": "right-arm pace",
+      "top": 0.16
+     },
+     {
       "name": "M Labuschagne",
+      "plays": 0.84,
       "wkts": 0.8,
-      "p2": 0.23,
+      "p2": 0.22,
       "runs4": 37,
       "kind": "right-arm pace",
-      "top": 0.13
+      "top": 0.07
      }
     ]
    }
   ],
-  "made": "2026-12-29 06:15 UTC"
+  "made": "2026-12-29 06:27 UTC"
  },
  "1545522": {
   "id": "1545522",
@@ -2333,35 +2472,38 @@
   "score1": "",
   "score2": "",
   "ground_used": "Bellerive Oval",
-  "win1": 0.512,
+  "win1": 0.51,
   "teams": [
    {
     "name": "Hobart Hurricanes",
-    "lineup_from": "2026-12-20",
+    "lineup_from": "2026-12-24",
     "total": [
-     136,
+     135,
      176,
      215
     ],
     "batting": [
      {
       "name": "SD Hope",
+      "plays": 0.75,
       "runs": 30,
       "p30": 0.38,
       "p50": 0.2,
-      "top": 0.24,
+      "top": 0.25,
       "new": false
      },
      {
       "name": "BJ Webster",
-      "runs": 27,
+      "plays": 0.81,
+      "runs": 26,
       "p30": 0.38,
       "p50": 0.18,
-      "top": 0.24,
+      "top": 0.23,
       "new": false
      },
      {
       "name": "BR McDermott",
+      "plays": 0.91,
       "runs": 25,
       "p30": 0.33,
       "p50": 0.16,
@@ -2369,15 +2511,8 @@
       "new": false
      },
      {
-      "name": "TH David",
-      "runs": 23,
-      "p30": 0.29,
-      "p50": 0.1,
-      "top": 0.16,
-      "new": false
-     },
-     {
       "name": "Nikhil Chaudhary",
+      "plays": 0.91,
       "runs": 22,
       "p30": 0.29,
       "p50": 0.1,
@@ -2385,7 +2520,17 @@
       "new": false
      },
      {
+      "name": "TH David",
+      "plays": 0.76,
+      "runs": 23,
+      "p30": 0.29,
+      "p50": 0.1,
+      "top": 0.17,
+      "new": false
+     },
+     {
       "name": "NR Hobson",
+      "plays": 0.75,
       "runs": 15,
       "p30": 0.13,
       "p50": 0.04,
@@ -2394,6 +2539,7 @@
      },
      {
       "name": "W Prestwidge",
+      "plays": 0.65,
       "runs": 12,
       "p30": 0.11,
       "p50": 0.03,
@@ -2404,22 +2550,25 @@
     "bowling": [
      {
       "name": "B Stanlake",
+      "plays": 0.79,
       "wkts": 1.2,
-      "p2": 0.36,
+      "p2": 0.35,
       "runs4": 36,
       "kind": "right-arm pace",
-      "top": 0.19
+      "top": 0.18
      },
      {
       "name": "A Zampa",
+      "plays": 0.75,
       "wkts": 1.1,
       "p2": 0.34,
-      "runs4": 31,
+      "runs4": 32,
       "kind": "leg spin",
       "top": 0.21
      },
      {
       "name": "M Bean",
+      "plays": 0.62,
       "wkts": 1.1,
       "p2": 0.29,
       "runs4": 36,
@@ -2428,14 +2577,16 @@
      },
      {
       "name": "Rishad Hossain",
+      "plays": 0.91,
       "wkts": 1.0,
-      "p2": 0.29,
+      "p2": 0.28,
       "runs4": 34,
       "kind": "leg spin",
       "top": 0.21
      },
      {
       "name": "W Prestwidge",
+      "plays": 0.65,
       "wkts": 0.9,
       "p2": 0.22,
       "runs4": 38,
@@ -2444,6 +2595,7 @@
      },
      {
       "name": "Nikhil Chaudhary",
+      "plays": 0.91,
       "wkts": 0.7,
       "p2": 0.16,
       "runs4": 32,
@@ -2452,6 +2604,7 @@
      },
      {
       "name": "BJ Webster",
+      "plays": 0.81,
       "wkts": 0.7,
       "p2": 0.16,
       "runs4": 32,
@@ -2462,15 +2615,16 @@
    },
    {
     "name": "Sydney Thunder",
-    "lineup_from": "2026-12-19",
+    "lineup_from": "2026-12-27",
     "total": [
-     135,
+     133,
      176,
-     216
+     217
     ],
     "batting": [
      {
       "name": "DA Warner",
+      "plays": 0.83,
       "runs": 36,
       "p30": 0.47,
       "p50": 0.3,
@@ -2478,73 +2632,55 @@
       "new": false
      },
      {
-      "name": "S Konstas",
-      "runs": 23,
-      "p30": 0.29,
-      "p50": 0.12,
-      "top": 0.16,
-      "new": false
-     },
-     {
       "name": "M Gilkes",
+      "plays": 0.9,
       "runs": 23,
       "p30": 0.3,
       "p50": 0.12,
-      "top": 0.15,
+      "top": 0.17,
       "new": false
      },
      {
       "name": "CT Bancroft",
+      "plays": 0.79,
       "runs": 26,
       "p30": 0.35,
       "p50": 0.15,
-      "top": 0.15,
+      "top": 0.18,
       "new": false
      },
      {
       "name": "SW Billings",
+      "plays": 0.9,
       "runs": 25,
       "p30": 0.31,
       "p50": 0.13,
-      "top": 0.12,
-      "new": false
-     },
-     {
-      "name": "JJ Bazley",
-      "runs": 14,
-      "p30": 0.12,
-      "p50": 0.03,
-      "top": 0.05,
+      "top": 0.16,
       "new": false
      },
      {
       "name": "DR Sams",
+      "plays": 0.9,
       "runs": 15,
       "p30": 0.13,
       "p50": 0.03,
-      "top": 0.05,
+      "top": 0.09,
       "new": false
      },
      {
       "name": "CJ Green",
+      "plays": 0.9,
       "runs": 14,
       "p30": 0.12,
       "p50": 0.03,
-      "top": 0.02,
-      "new": false
-     },
-     {
-      "name": "TD Andrews",
-      "runs": 8,
-      "p30": 0.03,
-      "p50": 0.0,
-      "top": 0.01,
+      "top": 0.06,
       "new": false
      }
     ],
     "bowling": [
      {
       "name": "TA Boult",
+      "plays": 0.75,
       "wkts": 1.3,
       "p2": 0.41,
       "runs4": 35,
@@ -2553,47 +2689,52 @@
      },
      {
       "name": "LH Ferguson",
-      "wkts": 1.2,
-      "p2": 0.37,
-      "runs4": 36,
+      "plays": 0.75,
+      "wkts": 1.3,
+      "p2": 0.39,
+      "runs4": 35,
       "kind": "right-arm pace",
-      "top": 0.21
+      "top": 0.2
      },
      {
       "name": "DR Sams",
+      "plays": 0.9,
       "wkts": 1.1,
-      "p2": 0.34,
+      "p2": 0.35,
       "runs4": 37,
       "kind": "left-arm pace",
-      "top": 0.21
+      "top": 0.22
      },
      {
       "name": "CJ Green",
+      "plays": 0.9,
       "wkts": 0.9,
-      "p2": 0.21,
+      "p2": 0.22,
       "runs4": 31,
       "kind": "off spin",
-      "top": 0.14
-     },
-     {
-      "name": "JJ Bazley",
-      "wkts": 0.9,
-      "p2": 0.23,
-      "runs4": 38,
-      "kind": "right-arm pace",
-      "top": 0.1
+      "top": 0.16
      },
      {
       "name": "TD Andrews",
+      "plays": 0.63,
       "wkts": 0.8,
-      "p2": 0.2,
+      "p2": 0.21,
       "runs4": 32,
       "kind": "left-arm orthodox",
-      "top": 0.11
+      "top": 0.13
+     },
+     {
+      "name": "AP O'Connor",
+      "plays": 0.53,
+      "wkts": 0.8,
+      "p2": 0.19,
+      "runs4": 38,
+      "kind": "",
+      "top": 0.06
      }
     ]
    }
   ],
-  "made": "2026-12-29 06:15 UTC"
+  "made": "2026-12-29 06:27 UTC"
  }
 }
