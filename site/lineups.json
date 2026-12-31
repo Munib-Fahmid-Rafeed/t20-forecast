@@ -233,5 +233,43 @@
    "https://www.crictracker.com/live-scores/six-vs-ren-9th-match-t20-big-bash-league-22-dec-2026/full-scorecard/",
    "https://crex.com/cricket-live-score/mlr-vs-sys-9th-t20-big-bash-league-2026-27-match-updates-1309/match-details"
   ]
+ },
+ {
+  "id": "1545513",
+  "league": "bbl",
+  "date": "2026-12-29",
+  "teams": {
+   "Melbourne Stars": [
+    "Thomas Rogers",
+    "Macalister Wright",
+    "Hilton Cartwright",
+    "Blake Macdonald",
+    "Matthew Spoors",
+    "Glenn Maxwell",
+    "Jamie Overton",
+    "Craig Overton",
+    "Liam Hatcher",
+    "Peter Siddle",
+    "Liam Blackford",
+    "Finn Allen"
+   ],
+   "Hobart Hurricanes": [
+    "Shai Hope",
+    "Will Prestwidge",
+    "Beau Webster",
+    "Ben McDermott",
+    "Tim David",
+    "Nikhil Chaudhary",
+    "Nick Hobson",
+    "Nathan Ellis",
+    "Rishad Hossain",
+    "Adam Zampa",
+    "Billy Stanlake"
+   ]
+  },
+  "sources": [
+   "https://www.vavel.com/en/cricket/2026/12/29/1285397-hobart-hurricanes-vs-melbourne-stars-live-latest-score-wickets-and-big-bash-league-updates.html",
+   "https://www.tapmad.com/blog/hobart-hurricanes-vs-melbourne-stars-live-toss-playing-xi/9594-5-0"
+  ]
  }
 ]
