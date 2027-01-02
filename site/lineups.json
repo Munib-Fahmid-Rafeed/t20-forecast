@@ -271,5 +271,46 @@
    "https://www.vavel.com/en/cricket/2026/12/29/1285397-hobart-hurricanes-vs-melbourne-stars-live-latest-score-wickets-and-big-bash-league-updates.html",
    "https://www.tapmad.com/blog/hobart-hurricanes-vs-melbourne-stars-live-toss-playing-xi/9594-5-0"
   ]
+ },
+ {
+  "id": "1545507",
+  "league": "bbl",
+  "date": "2026-12-23",
+  "teams": {
+   "Sydney Thunder": [
+    "David Warner",
+    "Cameron Bancroft",
+    "Matthew Gilkes",
+    "Nic Maddinson",
+    "Sam Billings",
+    "Aidan O'Connor",
+    "Chris Green",
+    "Daniel Sams",
+    "Tom Andrews",
+    "Lockie Ferguson",
+    "Trent Boult",
+    "Hugo Burdon"
+   ],
+   "Adelaide Strikers": [
+    "Matthew Short",
+    "Ben Stokes",
+    "Mackenzie Harvey",
+    "Liam Scott",
+    "Mark Chapman",
+    "Jason Sangha",
+    "Jerrssis Wadia",
+    "Lachlan Bangs",
+    "Nathan McAndrew",
+    "Haris Rauf",
+    "Lloyd Pope",
+    "Harry Nielsen"
+   ]
+  },
+  "sources": [
+   "https://www.vavel.com/en/cricket/2026/12/23/1284923-adelaide-strikers-vs-sydney-thunder-live-latest-score-wickets-and-big-bash-league-updates.html",
+   "https://www.newsbeep.com/au/1008689/",
+   "https://www.crictracker.com/live-scores/str-vs-thu-10th-match-t20-big-bash-league-23-dec-2026/full-scorecard/",
+   "https://www.tapmad.com/blog/adelaide-strikers-vs-sydney-thunder-live-bbl-match-10/9508-5-0"
+  ]
  }
 ]
